@@ -1,0 +1,1584 @@
+date,title,text,score,num_comments,subreddit,stock,url
+2025-09-28 09:00:15,"Using MGK, SCHD, and SCHY to create a value and quality tilted VT like portfolio","Hey everybody :)
+
+I've been doing a lot of investment self education lately (mostly with google and chatGPT) and I kind of wanted to ""come up for air"" so to speak and run an idea I have by actual people.
+
+I'll give the idea first and then try to explain some of the reasoning behind it and then detail a quick back of the napkin analysis of its performance. I'm trying to elicit discussion!
+
+**Portfolio Construction Rules**
+
+To start, we allocate a portion of MGK to the portfolio such that the weighting of the largest holding of MGK in our portfolio would be similar to the weighting of that position in VT.
+
+Right now, the largest holding of MGK is NVDA at 14.02%. NVDA's percentage in VT is 4.11%, so that would suggest an allocation of 4.11/14.02 or \~29.32% to MGK.
+
+Then we look at the US and international split of VT. Right now that's 36.6%, so we allocate 36.6% percent of our portfolio to SCHY.
+
+Then the rest is SCHD or in this case 100-29.32-36.6=34.08% to SCHD.
+
+**So right now we'd be 29.32% MGK, 36.6% SCHY, and 34.08% SCHD**
+
+Then annually, we rebalance using this same procedure.
+
+**Reasoning**
+
+I think the long term historical record is clear on what tends to happen in equity returns.
+
+Fundamental growth (i.e. sales growth, to a lesser extent earnings growth) tends to mean revert over time, usually within 10 years or so of a high growth period for a given firm.
+
+Profitability (i.e. ROIC or similar) tends to persist for much longer but also mean reverts in the long run (20+ years timeframe).
+
+Thus, what tends to happen is that a firm posts great growth results, gets bid up as investors forecast that growth into perpetuity, fails to live up to the forecasts, gets poor returns... and vice versa, poor growth tends to get forecasted into perpetuity and tends to rebound for underperforming firms...
+
+This leads to the value premium.
+
+However, just looking for lagging firms isn't a great idea because very often lagging firms are lagging for a reason, and that reason is that the business is dying (the ""value trap"" issue). One way to account for this and separate the ""temporarily setback"" from the ""dying"" companies is to use quality metrics, like ROIC, to identify the businesses that are still fundamentally doing ok even though their purchase multiples may be depressed.
+
+Buying a basket of firms like this has, historically, been a good way to get good returns.
+
+However, I think we all know what's coming next... this premium hasn't really manifested in global markets over the last 10-15 years, and instead we've seen the rise of massive, highly profitable firms where the growth doesn't seem to mean revert, and those firms have come to dominate our global indices.
+
+We all know the names... NVDA, MSFT, AAPL, AMZN, GOOGL... the dominant mega cap tech and tech adjacent firms that we know and love.
+
+Given this reality I think we have to ask ourselves a couple of questions... Is this performance a ""bubble"" in the sense of being an overvaluation of these companies, or is this an indication of fundamental changes in the structure of markets that are likely to persist over time...
+
+Frankly... I don't know, but here are some thoughts.
+
+The argument in favor of this being a structural shift in markets is fairly strong in my opinion.
+
+For one thing, the data that suggests that above described qualities of equities relies on data collected from time periods in which the types of companies that dominated our markets were very different that these types of companies. They tend to have much less need for capital investment to expand their operations and so can scale at a level faster and at higher rates of returns than companies in other industries. They have sources of reliable reoccurring revenue without necessarily needing to make new products or make new investments (i.e. software subscription services). They have network effects that are MASSIVE and usually reasonably high switching costs that make their customers sticky, and that's not even to get into the current big thing which is, of course, AI and where that could take us in terms of long term innovation.
+
+I've always liked the thought experiment that it makes no sense for a firm to grow at higher than average rates for a long period of time, because if they did, then their own growth would make up a larger and larger portion of overall growth that the actual underlying growth rate might converge upon their own growth rate (i.e. they're so BIG they're bringing UP the average on their own).
+
+It's seemed like a ridiculous proposition to me, but I've seen some data showing that spending on data centers (largely for AI) in the US has eclipsed ALL consumer spending at this point, and I've also seen data suggesting that the top 10% of all household contribute to approximately HALF of consumer spending
+
+In addition to those numbers are the weights in the indexes themselves. NVDA, one company, is literally more than 4% of the entire world publicly traded stock market... And the top 10 make up \~20%... In US markets it's even more crazy where NVDA, MSFT, AAPL, AMZN, META, AVGO, GOOGL, and TSLA make up more than a third of the S&P 500
+
+It's ridiculously top heavy, and historically, that might make you think ""it's a bubble"" but these aren't ridiculously bid up speculative firms with no earnings. They have high PEs for sure, but they're ridiculously profitable firms with good growth headwinds for the next decade.
+
+The market is fundamentally VERY different from the days of industrial, consumer staples, consumer discretionary, and financial firm dominance that (critically to our discussion) marked the time periods in which the research that suggests a value premium exists were based on. It's possible the markets have fundamentally changed.
+
+So...
+
+What do you do about all of that?
+
+Well for one thing, ""This time, it's different"" is a dangerous phrase in finance, and all of that ""structural change"" stuff I've just said might very well be exemplifying that phrase. Maybe, for example, there is a qualitative shift in AI design needed to reach AGI (whatever that means) level of intelligence that current LLM based models just can't solve and it's NOT just a scaling problem with data center size and computing power such that the current AI craze slows down over time (the disappointment of ChatGPT 5 is an indication this might be true) That's fairly reasonable imo, if this case is true then you just keep plugging at the value and quality premium and ignore the idea of big tech leading to a structural market change that invalidates it, and that strategy actually performs reasonably well, even in an environment of big tech dominance.
+
+As an example, SCHD (which is a dividend focused ETF but does a good job at capturing firms with good quality factors and good valuations imo) returned about 12.3% over the past decade, which is less than the S&P 500's 14.5% return over the same time period and much less than MGK's 17.97% returns over the same time period, but relative to historical norms of \~10% per year returns in US equities it's still very good, and it did it with very little exposure to the tech giants that have dominated US equities over that time period AND without seeing the same kind of multiple expansion that has happened in US markets over that time period.
+
+If you use the strategy I suggested for the portfolio as a whole but only the US slice, then you'd have a portfolio that's about 54% SCHD and 46% MGK, and that portfolio would have returned \~14.9% over the last decade whereas VTI only returned 13.9%, suggesting the premium is still ""working"" in the portion of the market that is NOT ""big growth.""
+
+Similarly, SCHY (or the index that underlies it as SCHY itself is only a few years old), which follows similar portfolio construction rules to SCHD but for international markets, got returns of 9.92% over the last decade whereas VXUS got only 7.54%.
+
+To me, this result suggests that maybe the idea of value and quality still ""works"" in the market, it just works in a different segment than these big tech players, and it's possible that at some point in the future, maybe soon, maybe far, that it reasserts itself largely enough to lead to a long term time period of outperformance as these big firms do actually finally face headwinds that materially hamper long term returns.
+
+Another approach is to give up on active investing in general and just buy an index.
+
+Again, this is very reasonable. It's probably what most people (including possibly me!) ""should"" do.
+
+However, I will assert that while it's VERY difficult to pick ""winners"" it's not as hard to pick losers, and if you just index, you do make sure you get the winners, but you also systemically buy... well, not so good companies... 
+
+I think a third option is the portfolio construction I detailed above.
+
+**The idea behind it** is that you're betting, in a globally proportionate way, on the value + quality premium showing up in the market in the long run while also hedging the idea that the current mega cap growth stock dominance is a true long term (like lifetime defining...) shift in the structure of markets such that they will continue their dominance and you weight them specifically in your portfolio in a similar way to how they would have been weighted in an indexing approach.
+
+**Performance Analysis**
+
+Ok, here's where I go over some numbers. I've already said a few of them in my discussion, but if I look at how that portfolio that I detailed at the top has performed, here's what it looks like:
+
+MGK 17.97% 10 year return 29.32% of the portfolio
+
+SCHD 12.3% 10 year return 34.08% of the portfolio
+
+SCHY 9.92% 10 year return (using the underlying index as a proxy) 36.6% of the portfolio
+
+**Total portfolio return:** 17.97\*0.2932+12.3\*0.3408+9.92\*0.366 = **13.08% CAGR**
+
+**VT Return: 11.16% CAGR**
+
+Now, this simplistic analysis has a few problems:
+
+We'll start with taxes. One of the biggest advantages to simple indexing strategies is how tax efficient they are. Even if you can find a strategy that outperforms them, doing so AFTER accounting for the tax drags associated with trading is VERY difficult.  This strategy is fairly tax efficient but less so than simply buying VT.
+
+Let's try to calculate a tax drag on each strategy.
+
+For VT, you're never selling... so you don't get hit with capital gains taxes, but you do get hit with dividend taxes. Let's assume you're paying the top US qualified dividend tax rate on your dividends, which is 20% and the yield on VT is \~1.72% so you get a tax drag of \~0.344% and... that's it...
+
+**Total VT return after taxes: 10.81 CAGR**
+
+For my proposed portfolio it's a little more complicated... First off, there are way more dividends. Though I used them as proxies for a value + quality tilt, SCHD and SCHY are fundamentally dividend funds.
+
+Right now SCHD pays a 3.8% yield and SCHY pays a 3.71% yield. MGT also pays a 0.4% dividends (yes, dividends on growth stocks!) Given their weights that's a total dividend yield of 0.4\*0.2932+3.8\*0.3408+3.71\*0.366 = \~2.78%
+
+Assuming the same tax rate and you get a tax drag for the dividend portion of \~0.56%
+
+Then for the rebalancing part. It's going to accumulate a tax drag, but it's hard to estimate how much. When I think through the logic of the rebalance, if the premise is true that the top growth will keep dominating BUT the REST of the market still sees a value premium (and in the last decade, it seems to have been a bit larger in the international markets) then we're likely consistently moving money toward MGT and out of SCHD and SCHY and we know that the price return portion of our total return was roughly 10.3% per year, if we assume the top long term capital gains tax rate on ALL of that it would be a 2% drag per year (20% rate) but since most of our portfolio is NOT being rebalanced, it would likely be far smaller.
+
+This is much harder to guestimate without doing a more detailed backtest, I posed the question to ChatGPT and it suggested a \~0.3% drag, which would indicate moving around \~15% of the portfolio each year. That seems reasonable, but I'll go ahead and assume a higher one of 0.5% per year to be safe.
+
+That leaves us with a **total portfolio return after taxes of 12.02% CAGR**
+
+That's some significant outperformance!
+
+Obviously there are a few issues here. Firstly past performance does not predict future performance. Secondly, this ""back of the napkin"" method ignores a lot of things. For one thing, I started with the current split of MGK to SCHD to SCHY which is likely NOT what it would have been if I'd followed the same rules 10 years ago. Would the shifts over the last decade have made the returns higher or lower? Idk. Thirdly, I used current dividend yields to estimate tax drag instead of actual historical ones. Is the yield of this portfolio similar throughout time? Also, idk, a rising allocation toward the megacaps that tend to pay less in dividends might suggest that past years would have had more dividends. Also, SCHY has been on a tear this year (impact of tariff concerns in the US I think) so it's dividend is MUCH lower than it has been for most of the last decade. Similarly SCHD's is higher (and for similar reasons, again showing this structural divide, the tariff concerns are impacting NON mega cap growth US firms, but the mega cap growth is enough to still bring up the index...)
+
+Of course, another piece is that I haven't analyzed volatility or drawdowns. As someone who is mostly long term and fundamentals driven, I tend to care about this less than average, but it would be important to analyze before drawing conclusions. I suspect it would perform reasonably well. MGK is high volatility but again we're just holding in proportion to its weighting in the index and SCHD and SCHY both tend to have low volatility holdings.
+
+There would need to be more extensive back testing done to figure out if there is any value to this strategy...
+
+But... I think the reasoning behind it is sound (capture value + quality premium in a globally diversified way while hedging mega cap growth dominance) and initial ""back of the napkin"" math looks promising
+
+**I know that was a long post... thanks for reading :)**
+
+**Thoughts?**",0,9,investing,AAPL,https://reddit.com/r/investing/comments/1nse5u1/using_mgk_schd_and_schy_to_create_a_value_and/
+2025-09-26 15:00:31,"r/Stocks Daily Discussion & Fundamentals Friday Sep 26, 2025","This is the daily discussion, so anything stocks related is fine, but the theme for today is on fundamentals, but if fundamentals aren't your thing then just ignore the theme.
+
+Some helpful day to day links, including news:
+
+* [Finviz](https://finviz.com/quote.ashx?t=spy) for charts, fundamentals, and aggregated news on individual stocks
+* [Bloomberg market news](https://www.bloomberg.com/markets)
+* StreetInsider news:
+  * [Market Check](https://www.streetinsider.com/Market+Check) - Possibly why the market is doing what it's doing including sudden spikes/dips
+  * [Reuters aggregated](https://www.streetinsider.com/Reuters) - Global news
+
+-----
+
+Most fundamentals are updated every 3 months due to the fact that corporations release earnings reports every quarter, so traders are always speculating at what those earnings will say, and investors may change the size of their holdings based on those reports.
+
+Expect a lot of volatility around earnings, but it usually doesn't matter if you're holding long term, but keep in mind the importance of earnings reports because a trend of declining earnings or a decline in some other fundamental will drive the stock down over the long term as well.
+
+But growth stocks don't rely so much on EPS or revenue as long as they beat some other metric like subscriber count:  Going from 1 million to 10 million subscribers means more revenue in the future.
+
+Value stocks do rely on earnings reports, investors look for wall street expectations to be beaten on both EPS & revenue.  You'll also find value stocks pay dividends, but never invest in a company solely for its dividend.
+
+
+See the following word cloud and click through for the wiki:
+
+[Market Cap - Shares Outstanding - Volume - Dividend - EPS - P/E Ratio - EPS Q/Q - PEG - Sales Q/Q - Return on Assets (ROA) - Return on Equity (ROE) - BETA - SMA - quarterly earnings](https://www.reddit.com/r/stocks/wiki/fundamentals-themed-post)
+
+If you have a basic question, for example ""what is EBITDA,"" then google ""investopedia EBITDA"" and click the Investopedia article on it; do this for everything until you have a more in depth question or just want to share what you learned.
+
+Useful links:
+
+* [Investopedia page](https://www.investopedia.com/fundamental-analysis-4689757/) on fundamental analysis including [Discounted Cash Flow](https://www.investopedia.com/university/dcf/) analysis; see [definition here](https://www.investopedia.com/terms/d/dcf.asp) and read [their PDF on the topic.](http://i.investopedia.com/inv/pdf/tutorials/fundamentalanalysis_intro.pdf)
+* [FINVIZ](https://finviz.com/quote.ashx?t=aapl) for fundamental data, charts, and aggregated news
+* [Earnings Whisper](https://www.earningswhispers.com/stocks/aapl) for earnings details
+
+See our past [daily discussions here.](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+%22r%2Fstocks+daily+discussion%22&restrict_sr=on&sort=new&t=all)  Also links for:  [Technicals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Atechnicals&restrict_sr=on&include_over_18=on&sort=new&t=all) Tuesday, [Options Trading](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Aoptions&restrict_sr=on&include_over_18=on&sort=new&t=all) Thursday, and [Fundamentals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Afundamentals&restrict_sr=on&include_over_18=on&sort=new&t=all) Friday.",14,231,stocks,AAPL,https://reddit.com/r/stocks/comments/1nqwu3l/rstocks_daily_discussion_fundamentals_friday_sep/
+2025-09-26 02:16:26,Excel sheet to mock portfolio???,"I have a Google/Excel sheet that has ticker symbols and an allocation percentage for each ticker (e.g. AAPL -- 2.5%) that adds up to 100%.
+
+I want to port this over to a program that will change it into a mock portfolio for me. 
+
+Please note that this necessitates simulating fractional share purchases, which I have not been able to find an app that does this, paper-wise, yet.
+
+Any suggestions?",1,4,stocks,AAPL,https://reddit.com/r/stocks/comments/1nqi5hg/excel_sheet_to_mock_portfolio/
+2025-09-25 08:58:51,AAPL YOLO. Paging Tim Cook,Another $70k YOLO on AAPL calls. Smooth brain. ,30,29,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1npwdlf/aapl_yolo_paging_tim_cook/
+2025-09-23 23:59:55,10 Years ago my net worth was $0,"Got lucky in crypto and hit big last year. Have since been slowly moving(trying to hold for those LT Gains) funds from that into stocks(and Savings of course) and just exceeded $100k in gains for my combined 2025 realized + unrealized gains. There have been a few option plays throughout the year but for most of it the combined gains relate to standard stock plays. My current big ones being:
+
+MU - $13,483.76 (84.21%)
+
+NVDA - $16,072.01 (41.14%)
+
+OKLO - 30,016.55 (420.24%) 
+
+QS - $12,492.40 (138.59%)
+
+Big Ls
+
+LUNR - -$7,386.70 (41.33%)
+
+My fake girlfriend and her boyfriend are tired of hearing about it so was hoping to get some praise from rando degens on the internet. 10 years ago I was starting my entry level job with a fresh $68,000 of student loan debt attached to my name so just know anyone can get lucky.",1530,142,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1nopbhh/10_years_ago_my_net_worth_was_0/
+2025-09-23 18:05:15,Weekly Semiconductor Brief - Confidence is rising,"I have an overview for myself on semiconductor companies stock prices and compare it with rest of the market and industry. I thought it might be interesting to you as well. I am open to suggestions to improvements. 
+
+**Weekly overview (7 day change)**
+
+* S&P500 +1.32%
+* Semiconductor industry +4.23%
+
+**Winners of the week**
+
+* Synopsys SNPS          20.85%
+* Teradyne TER              18.65%
+* ACM Research ACMR 18.55%
+
+**Losers of the week**
+
+* MediaTek 2454         -10.42%
+* Wolfspeed WOLF        -9.31%
+* ARM Holdings ARM    -6.09%
+
+**Most traded of the week**
+
+* NVIDIA NVDA       $1,051,164,049
+* Intel INTC.            $1,003,355,538
+* Apple AAPL          $423,437,422
+
+My comments: Semiconductor industry had a strong week. Nvidia’s $5 billion investment in Intel boosted confidence in future chip collaborations, while upgrades for Applied Materials and Lam Research highlighted stronger equipment orders tied to AI and memory recovery. Teradyne also surged on reports of increased adoption of its testers by TSMC.",5,1,investing,AAPL,https://reddit.com/r/investing/comments/1nog6f0/weekly_semiconductor_brief_confidence_is_rising/
+2025-09-23 06:11:20,Wait 1 more month,Wait ,91,23,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1no3iaz/wait_1_more_month/
+2025-09-23 03:22:31,To Valhalla.,Bought a bunch of moonshot stocks last Wednesday. Positions in pics,16,5,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1nnzquy/to_valhalla/
+2025-09-23 02:02:42,AAPL calls bagholding since May,,31,15,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1nnxqti/aapl_calls_bagholding_since_may/
+2025-09-23 01:55:52,I overcame my degeneracy,"A month ago, I posted that I had lost 20k on 0DTE NVDA/TSLA calls and y'all roasted me. I thought the first one was free, but it wasn't.
+
+So I considered the 20k to be tuition and a month later I somehow dug myself out of the grave.
+
+Now I'm loaded up on AMZN 230c expiring 10/10
+
+",383,70,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1nnxkam/i_overcame_my_degeneracy/
+2025-09-22 20:10:15,Best trade of my life,Bought Apple Calls July 31st when it was 203$ a share on the hopes on them being too big and smart to get hit by tariffs as well as their AI program getting better,687,85,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1nnoawe/best_trade_of_my_life/
+2025-09-21 19:30:58,"Week Recap: Fed cut interest rates by 25 bps and its first cut since December 2024. The Russell 2000 reached the all-time level since 2021 and 2024. The S&P 500 extended winning streak to 3-week. Sep. 15, 2025 – Sep. 19, 2025","First of all, I don't want to be misunderstood. This heat map is weekly that it visualized via closing prices from September 12 to September 19.
+
+Generally, there is 3 main topic on this week that are FOMC meeting, TikTok's U.S. control, and Intel's stock purchasing. The week started quietly and then optimism increased step by step toward the end.
+
+📊 Here are the S&P 500's week-by-week results for the last 4 week,
+
+August 22 close at 6,466.91 - August 29 close at 6,460.27 🔴 (-0.10%)
+
+August 29 close at 6,460.27 - September 5 close at 6,481.52 🟢 (+0.33%)
+
+September 5 close at 6,481.52 - September 12 close at 6,584.29 🟢 (+1.59%)
+
+September 12 close at 6,584.29 - September 19 close at 6,664.39 🟢 (+1.22%)
+
+🔸 Monday: Volatility was low and volume is around the 20-day average during the first 3 of the week. Before the session, Trump said shift to six-month corporate reporting cycle. This would save money and improve management. The stock market opened slightly higher. In the session, Nasdaq extended gains and reach the 1%. The stock market closed higher. 🟢
+
+🔸 Tuesday: Before the session, Scott Bessent said 25 bps cut is priced-in. The stock market opened slightly higher as Monday. In the session, Tesla tried to extend gain and reach to 3%. Stephen Miran sworn in as governor. The stock market closed slightly lower. 🔴
+
+🔸 Wednesday: The Fed meeting arrived. Trade Advisor Navarro recommended the Fed should cut by 50 bps today and another 50 bps at next meeting. The stock market opened mixed, but there are nearly flat. Fed cut interest rates by 25 bps and its first time since December 2024. Gold fell around 1% after the decision. The stock market closed slightly lower. 🔴
+
+🔸 Thursday: Nvidia agreed to buy $5B stake from Intel and then Intel jumped more than 25% in a single day. The stock market opened higher. Trump said stocks will do much better as time goes by. Russell 2000 index hit 2,450 level and its all-time high from November 2021 and November 2024. It's a good sign for the momentum separated to all stocks for a long time. The S&P 500 and Nasdaq closed at all-time high. 🟢
+
+🔸 Friday: Trump asked Supreme Court to let him Fire Fed's Lisa Cook. The stock market opened mixed. Also, Friday was Triple Witching day which occurs quarterly on the third Friday of March, June, September, and December. Triple witching days can cause a spike in trading activity. As result, volume was highest level for last 5 months. Trump and China talked about TikTok. Trump made a call with President Xi of China and he said very productive and appreciate the TikTok approval. As result, Oracle gained more than 4%. The stock market closed higher and completed the week at all-time high. 🟢
+
+The first rate cut is done. We could see two more cut in this year because labor market data revision damaged to Fed confidence. The next Fed meeting is in November. The probability of 25 point rate cut is 92% in CME FedWatch Tool. On the other hand, M2 Money Supply are supported to lower inflation. Russell 2000 reached to all-time high again after a long time. The stock market rally could continue in the nice period.
+
+What do you think? What do you think? How was your week?
+
+❓ Note: Many people have asked where screenshots come from in my previous posts. I'm using Stock+ on iPhone and iPad. You can find it on the App Store. If you're using Android, I'm now sure if it's available, but you can try searching ""Stock Map"" or ""Heat Map"". ",23,3,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1nmsqvs/week_recap_fed_cut_interest_rates_by_25_bps_and/
+2025-09-21 03:20:10,AAPL: Strong iPhone 17 demand,"**Apple has asked suppliers to boost production of iPhone 17 model, the Information reports** https://www.reuters.com/business/apple-has-asked-suppliers-boost-production-iphone-17-model-information-reports-2025-09-19/
+
+""Apple this week asked Luxshare Precision, one of its two main iPhone assemblers in China, alongside Foxconn, to boost daily output of the standard iPhone 17 by about 40%""
+
+**Apple’s iPhone 17 Sales Open to Strong Demand for Pro Models**
+https://www.bloomberg.com/news/articles/2025-09-19/apple-s-iphone-17-air-go-on-sale-to-years-of-demand-for-new-look
+
+""The new phones, which bring a fresh look in addition to battery life and camera improvements, attracted long lines at Apple stores from Hong Kong to London to New York to Los Angeles.""
+
+**JD.com (JD) Shares Rise as iPhone 17 Breaks Sales Records**
+https://www.gurufocus.com/news/3113835/jdcom-jd-shares-rise-as-iphone-17-breaks-sales-records
+
+""The boost in stock price comes as JD.com reported that the pre-sale of Apple's iPhone 17 series set a new sales record. Within the first minute of pre-sale, transactions surpassed the entire day's sales from the previous year. By 10 AM on September 19, trade-ins for the iPhone 17 quadrupled compared to the same period last year.""",253,96,stocks,AAPL,https://reddit.com/r/stocks/comments/1nmambu/aapl_strong_iphone_17_demand/
+2025-09-20 15:36:17,"Apple Calls, it was a nice play one of my longest plays",,110,19,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1nluat8/apple_calls_it_was_a_nice_play_one_of_my_longest/
+2025-09-19 22:10:23,I think I’m gonna get the new iPhone,,2297,117,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1nl8l2t/i_think_im_gonna_get_the_new_iphone/
+2025-09-19 15:00:42,"r/Stocks Daily Discussion & Fundamentals Friday Sep 19, 2025","This is the daily discussion, so anything stocks related is fine, but the theme for today is on fundamentals, but if fundamentals aren't your thing then just ignore the theme.
+
+Some helpful day to day links, including news:
+
+* [Finviz](https://finviz.com/quote.ashx?t=spy) for charts, fundamentals, and aggregated news on individual stocks
+* [Bloomberg market news](https://www.bloomberg.com/markets)
+* StreetInsider news:
+  * [Market Check](https://www.streetinsider.com/Market+Check) - Possibly why the market is doing what it's doing including sudden spikes/dips
+  * [Reuters aggregated](https://www.streetinsider.com/Reuters) - Global news
+
+-----
+
+Most fundamentals are updated every 3 months due to the fact that corporations release earnings reports every quarter, so traders are always speculating at what those earnings will say, and investors may change the size of their holdings based on those reports.
+
+Expect a lot of volatility around earnings, but it usually doesn't matter if you're holding long term, but keep in mind the importance of earnings reports because a trend of declining earnings or a decline in some other fundamental will drive the stock down over the long term as well.
+
+But growth stocks don't rely so much on EPS or revenue as long as they beat some other metric like subscriber count:  Going from 1 million to 10 million subscribers means more revenue in the future.
+
+Value stocks do rely on earnings reports, investors look for wall street expectations to be beaten on both EPS & revenue.  You'll also find value stocks pay dividends, but never invest in a company solely for its dividend.
+
+
+See the following word cloud and click through for the wiki:
+
+[Market Cap - Shares Outstanding - Volume - Dividend - EPS - P/E Ratio - EPS Q/Q - PEG - Sales Q/Q - Return on Assets (ROA) - Return on Equity (ROE) - BETA - SMA - quarterly earnings](https://www.reddit.com/r/stocks/wiki/fundamentals-themed-post)
+
+If you have a basic question, for example ""what is EBITDA,"" then google ""investopedia EBITDA"" and click the Investopedia article on it; do this for everything until you have a more in depth question or just want to share what you learned.
+
+Useful links:
+
+* [Investopedia page](https://www.investopedia.com/fundamental-analysis-4689757/) on fundamental analysis including [Discounted Cash Flow](https://www.investopedia.com/university/dcf/) analysis; see [definition here](https://www.investopedia.com/terms/d/dcf.asp) and read [their PDF on the topic.](http://i.investopedia.com/inv/pdf/tutorials/fundamentalanalysis_intro.pdf)
+* [FINVIZ](https://finviz.com/quote.ashx?t=aapl) for fundamental data, charts, and aggregated news
+* [Earnings Whisper](https://www.earningswhispers.com/stocks/aapl) for earnings details
+
+See our past [daily discussions here.](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+%22r%2Fstocks+daily+discussion%22&restrict_sr=on&sort=new&t=all)  Also links for:  [Technicals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Atechnicals&restrict_sr=on&include_over_18=on&sort=new&t=all) Tuesday, [Options Trading](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Aoptions&restrict_sr=on&include_over_18=on&sort=new&t=all) Thursday, and [Fundamentals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Afundamentals&restrict_sr=on&include_over_18=on&sort=new&t=all) Friday.",9,285,stocks,AAPL,https://reddit.com/r/stocks/comments/1nkyy6t/rstocks_daily_discussion_fundamentals_friday_sep/
+2025-09-19 09:41:33,GOOG and META Bull?,"$GOOG and $META is the future of consumer i think
+
+Both have proven their willingness to invest years and years of R&D to get us some pretty magical stuff. Don't think OpenAI with their 3 year project for consumer devices will get there any time soon... and AAPL is... asleep
+
+(launch fails aside... sh\*t happens sometimes)
+
+Thoughts?",112,61,stocks,AAPL,https://reddit.com/r/stocks/comments/1nktpuw/goog_and_meta_bull/
+2025-09-17 21:43:45,Should American Investors Be Concerned About China's Slowdown?,"The most recent data from China showed that retail sales were up 3.4%, fixed-asset investment was just up 0.5%, and industrial production was up 5.2% YoY (the lowest in a year). This suggests a decline in local demand, which might have an impact on commodities, multinational corporations (AAPL, TSLA, NKE), and international commerce.
+
+On the other hand, slower growth in China reduces inflation pressure, perhaps allowing the Fed to make cuts. Is domestic resiliency sufficient to keep stocks rising, or does this become a drag on U.S. earnings?",39,41,stocks,AAPL,https://reddit.com/r/stocks/comments/1njhhw8/should_american_investors_be_concerned_about/
+2025-09-17 18:27:42,GOOG ONE-TRICK FREE MONEY BULL CASE,"Jpow might fuck us today so let me give you a generational buy opp. I've been picking up goog $GOOG on every dip, and i'm here to tell you why this shit is literally free money.
+
+**POSITION: 75% OF MY PORT.**
+
+# THE CORE
+
+* **SEARCH & ADS (NOT A MONOPOLY KEK).**  This is the free-money printer.
+* **THE WAR CHEST (CASH AND BUYBACKS)** They're sitting on **$100B+ IN CASH** making billions in interest. AND they're pumping their own stock with a **$70B BUYBACK** program.
+
+# THE HYPER-GROWTH
+
+* **GEMINI: #1 APP ON THE APPLE STORE.** Their model is already the best. Rumor is **Gemini 3.0 is going to eat even more ass**. They have the best photo editing, best video generation, and just bought windsurf. They are winning the AI race right now, and it's not even close. GPT5 worse than Gemini pro v2.5 lmaoooo.  Flash cost nothing and gemini will always offer this for free
+   * ""**Transformers was one of research leadership. They gave the blueprint to the entire world in June 2017, and within 12-18 months, the entire AI industry, including Google itself, was building on it.**""
+* **TPUs.** This is the hardware *literally built for LLMs* (which is half the stock market now).  They can start selling the shovels in a 20-trillion-dollar gold rush.
+   * ""Google was using its own large-scale, custom AI hardware for two full years before its main competitor""
+* **AI INCREASING MARGIN**  They're plugging this LLMS *directly into the ad engine* and this means higher margins on their main money-printer. They're using AI to make the printer go *faster*.
+* **CLOUD** \- GCP is growing at **30%+ YOY** and is ripping market share straight from AWS and Azure. This is the growth engine.
+
+# THE MOAT
+
+* **YOUTUBE.** This is video, streaming, TV, *everything*. It's the most-watched platform in the world, and Shorts is knee-capping TikTok BY ORACLE
+* **ANDROID + PLAY STORE :** hey own the OS for **70%+ of all phones on earth**. Every app, every in-game purchase Google gets a cut. Bless apple
+* \*\*CHROME .\*\*They own the browser that literally everyone uses.  They literally PAY firefox to exist.
+* **GOOGLE MAPS:** It's a monopoly. Every other app (Uber, Zillow) pays Google to use their maps. Plus, it's the front door for all local ads. They own navigation.
+* **WORKSPACE (Gmail/Drive)** They own the productivity suite for half the planet, and now they're plugging Gemini right into it.
+* **SEARCH-DATA:** Yes they know everything about you.  Yes they have the most data in the world
+
+# THE MOONSHOTS
+
+* **GOOGLE VENTURES (The In-House Degen Fund)**  Did you know Google is basically a VC fund?
+   * **14% of ANTHROPIC** (Valuation $200B 🚀)
+   * **8% of SPACEX** (Valuation $400B 🚀)
+   * ...plus they free-rolled into **UBER** and **SLACK**.
+* **WAYMO:** Self-driving cars. The private market says this bet has **4x'd since last year**. This is the future of transport.
+* **DEEPMIND & ISOMORPHIC LABS:** This is the AlphaFold shit. They are using AI to discover new drugs and cure diseases. This alone is a multi-trillion-dollar lotto ticket.
+* **VERILY** The life-sciences bet. This shit already raised **$3.5 BILLION**. It's only going up.
+* **QUANTUM** This is the long-term bet. If this pays off, they win....and they will.
+
+# THE ""OH YEAH, THEY OWN THAT TOO"" LIST
+
+* **HARDWARE (Pixel, Nest, Home)**
+* **INFRASTRUCTURE (Google Fiber, Voice)**
+* **REAL ESTATE (The Landlord)** They own infinite prime-ass real estate. Chelsea Market in NYC? That's theirs.
+* **CRYPTO:** Yes. They're building a L1.
+
+TABLE GENERATED WITH GEMINI
+
+    **Hypothetical Google (GOOGL) Price at Other Mag 7 P/E Ratios**
+    *(Based on GOOGL TTM EPS of ~$9.48)*
+    
+    | Company   | Ticker | Approximate P/E Ratio | Hypothetical GOOGL Price (at $9.48 EPS) |
+    
+    | Meta      | META | 27.20  | $257.86 |
+    | Amazon    | AMZN | 34.80  | $329.81 |
+    | Apple     | AAPL | 36.03  | $341.56 |
+    | Microsoft | MSFT | 37.16  | $352.28 |
+    | Nvidia    | NVDA | 51.50  | $488.22 |
+    | Tesla     | TSLA | 237.46 | $2,251.27 |
+
+**TL;DR: THIS SHIT IS FREE. Buy the dip if JPOW fuck us**
+
+DOWNLOAD GEMINI IT WROTE SOME OF THIS
+
+DOYR. Not financial advice.  🚀🚀🚀",137,58,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1njcfnv/goog_onetrick_free_money_bull_case/
+2025-09-13 22:33:01,In 5 days i gained back 9 months of losses.,"That pump mid chart was April 8th-9th. Got lucky with NVDA and SPY puts for liberation day, then on the 9th I got in midway on apple calls for about 2k. Proceeded to lose big from either buying in at a bad time and selling for a loss, buying and it going in the wrong direction immediately, holding out on hope for the next day to crush me, being greedy wanting more profits and watching it all fall. All those reasons led to that bottom point on september 4th.
+
+This past 2 weeks I got luckier than all fuck on my option picks. Wish I held the oracle calls but the euphoria of going from being over leveraged by 1k, (hence why my account reads into the negative after pulling out my money) to earning 15k in 7 trading days. I took out 12k, and bought myself essentially a free trip next weekend. 11k in the savings, 3k on OPEN 13C for 9/26, which i sold some already for a profit. 
+
+My next goal is to get to -50% on my All time chart. But thats after I upgrade my life.",251,44,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1ng2qrk/in_5_days_i_gained_back_9_months_of_losses/
+2025-09-12 15:00:32,"r/Stocks Daily Discussion & Fundamentals Friday Sep 12, 2025","This is the daily discussion, so anything stocks related is fine, but the theme for today is on fundamentals, but if fundamentals aren't your thing then just ignore the theme.
+
+Some helpful day to day links, including news:
+
+* [Finviz](https://finviz.com/quote.ashx?t=spy) for charts, fundamentals, and aggregated news on individual stocks
+* [Bloomberg market news](https://www.bloomberg.com/markets)
+* StreetInsider news:
+  * [Market Check](https://www.streetinsider.com/Market+Check) - Possibly why the market is doing what it's doing including sudden spikes/dips
+  * [Reuters aggregated](https://www.streetinsider.com/Reuters) - Global news
+
+-----
+
+Most fundamentals are updated every 3 months due to the fact that corporations release earnings reports every quarter, so traders are always speculating at what those earnings will say, and investors may change the size of their holdings based on those reports.
+
+Expect a lot of volatility around earnings, but it usually doesn't matter if you're holding long term, but keep in mind the importance of earnings reports because a trend of declining earnings or a decline in some other fundamental will drive the stock down over the long term as well.
+
+But growth stocks don't rely so much on EPS or revenue as long as they beat some other metric like subscriber count:  Going from 1 million to 10 million subscribers means more revenue in the future.
+
+Value stocks do rely on earnings reports, investors look for wall street expectations to be beaten on both EPS & revenue.  You'll also find value stocks pay dividends, but never invest in a company solely for its dividend.
+
+
+See the following word cloud and click through for the wiki:
+
+[Market Cap - Shares Outstanding - Volume - Dividend - EPS - P/E Ratio - EPS Q/Q - PEG - Sales Q/Q - Return on Assets (ROA) - Return on Equity (ROE) - BETA - SMA - quarterly earnings](https://www.reddit.com/r/stocks/wiki/fundamentals-themed-post)
+
+If you have a basic question, for example ""what is EBITDA,"" then google ""investopedia EBITDA"" and click the Investopedia article on it; do this for everything until you have a more in depth question or just want to share what you learned.
+
+Useful links:
+
+* [Investopedia page](https://www.investopedia.com/fundamental-analysis-4689757/) on fundamental analysis including [Discounted Cash Flow](https://www.investopedia.com/university/dcf/) analysis; see [definition here](https://www.investopedia.com/terms/d/dcf.asp) and read [their PDF on the topic.](http://i.investopedia.com/inv/pdf/tutorials/fundamentalanalysis_intro.pdf)
+* [FINVIZ](https://finviz.com/quote.ashx?t=aapl) for fundamental data, charts, and aggregated news
+* [Earnings Whisper](https://www.earningswhispers.com/stocks/aapl) for earnings details
+
+See our past [daily discussions here.](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+%22r%2Fstocks+daily+discussion%22&restrict_sr=on&sort=new&t=all)  Also links for:  [Technicals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Atechnicals&restrict_sr=on&include_over_18=on&sort=new&t=all) Tuesday, [Options Trading](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Aoptions&restrict_sr=on&include_over_18=on&sort=new&t=all) Thursday, and [Fundamentals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Afundamentals&restrict_sr=on&include_over_18=on&sort=new&t=all) Friday.",18,279,stocks,AAPL,https://reddit.com/r/stocks/comments/1neymv0/rstocks_daily_discussion_fundamentals_friday_sep/
+2025-09-09 23:42:25,"$AAPL - Apple launches Iphone 11, again.",,25657,831,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1ncqf7p/aapl_apple_launches_iphone_11_again/
+2025-09-09 20:16:22,Fill me Tim Apple 🚀🚀🚀,"Apple Calls. Just made 2k off spy puts now straight into this.
+",67,53,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1nckwn3/fill_me_tim_apple/
+2025-09-09 06:55:32,Waiting to see $AAPL iPhone designs tomorrow? Just browse cases for sale on $AMZN.,I’m not too hyped up about the release but just thought I’d see how it looks so I can buy puts or calls. Lol. ,1481,244,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1nc5wns/waiting_to_see_aapl_iphone_designs_tomorrow_just/
+2025-09-08 08:22:48,Does tax-loss harvesting actually do anything?,"I am 67 years old and have around $450k in my pension, two 401(k)s and an IRA. However I also have 11,200 shares of AAPL in a brokerage account with a total cost basis under $6000. So I don't want to sell anything while I am still working for fear of exceeding the $200k Obamacare tax threshold and triggering the additional 3.8% tax. I have been talking to the investment advisors at my bank who are trying to convince me to let them manage everything with the aim of using tax-lost harvesting to sell my AAPL shares and diversify before I retire at 70. Does this make any sense at all? It seems to me that eventually I will need to pay capital gains tax one way or another and my goal is to keep as much of that to 15% tax as possible. Also FYI I live in Washington State so there is a second 7% tax on all capital gains over $270,000 or so.",64,129,investing,AAPL,https://reddit.com/r/investing/comments/1nbchk7/does_taxloss_harvesting_actually_do_anything/
+2025-09-07 21:42:35,"Week Recap: The stock market closed higher. Labor market grow slow. A rate cut is almost certain, but recession concerns are rising. September 1, 2025 – September 5, 2025","First of all, I don't want to be misunderstood. This heat map is weekly that it visualized via closing prices from August 29 to September 5.
+
+Tariff uncertainty and Trump's attacks on Powell is our regular agenda. In addition, we will hear to more recession concerns again due to labor market grow slow.
+
+📊 Here are the S&P 500's week-by-week results for the last 4 week,
+
+August 8 close at 6,389.45 - August 15 close at 6,449.79 🟢 (0.94%)
+
+August 15 close at 6,449.79 - August 22 close at 6,466.91 🟢 (0.27%)
+
+August 22 close at 6,466.91 - August 29 close at 6,460.27 🔴 (-0.10%)
+
+August 29 close at 6,460.27 - September 5 close at 6,481.52 🟢 (+0.33%)
+
+🔸 Monday: Holiday.
+
+🔸 Tuesday: After the 3-day holiday, the stock market damaged as U.S. had to refund tariff money and opened lower than 1%. 30-Year Treasury Yield hit 5% again. Trump said that stock markets down today because it needs the tariffs. The stock market closed lower and September started with losing. 🔴
+
+🔸 Wednesday: Fed meeting is approaching and Fed's Waller said we should cut at next meeting. Trump said need an early decision from supreme court on tariffs and stock market goes down because of uncertainty. The stock market opened higher. Google avoids worst-case penalties in antitrust case and the stock jumped more than 8%. This lifted the market. Nasdaq gained nearly 1% and the stock market closed higher. 🟢
+
+🔸 Thursday: Before the session, ADP Employment Changes came in below expectations, but it is still positive. Continuing Jobless Claims came at 1,940K. I think, it's good sign below 2,000K because Fed will start rate cut, but it should be from inflation. Labor market grow slow. The stock market opened slightly higher. The session was quiet, but S&P 500 closed a new all-time high at 6,502.08. 🟢
+
+🔸 Friday: Before the session, Nonfarm Payrolls came in below expectations, but it's positive like ADP Employment Changes. U.S. added 22,000 Jobs in August. The stock market opened higher, but high volatility was here. Trump continued to attack Powell and said that as usual, he's to late. The stock market lost gains and closed lower. 🔴
+
+Rate cut in September is almost certain. Moreover, the probability of 25 point rate cut is 89% and the probability of 50 point rate cut is 11% in CME FedWatch Tool. The are three more meetings left until end of the year and all of them expecting rate cut. However, a new concern is arrived again. The Core PCE inflation is steady at around 2.9%. If Fed cuts interest rate due to job market, recession fears could come with selling. We don't need to panic for now, but this risk must keep in mind.
+
+What do you think? What do you think? How was your week?
+
+❓ Note: Many people have asked where screenshots come from in my previous posts. I'm using Stock+ on iPhone and iPad. You can find it on the App Store. If you're using Android, I'm now sure if it's available, but you can try searching ""Stock Map"" or ""Heat Map"". ",47,48,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1naxak3/week_recap_the_stock_market_closed_higher_labor/
+2025-09-07 08:01:11,Why no Leveraged ETF under 1x?,"
+There’s been an explosion of leveraged funds of all different types recently, and it’s getting a little ridiculous: There are 1.5x, 2x, 3x, for indexes, sectors, industries, countries, and even individual stocks. Want 2x leverage for Japanese stocks? No problem- EZJ. Want 2x leverage for AAPL? AAPU is for you. And there’s dozens of 2x short ETFs too. But, as far as I can tell, there’s no leveraged funds between 0 and 1x, and I don’t see why. 
+
+The benefit of leveraged funds is obviously higher yields, and the drawback is volatility decay. If the S&P 500 goes up 20$ and then back down 20$, you end up losing money with leverage. With a lower leverage, like .75, the opposite would happen. Instead of volatility decay, you’d have volatility *growth.* Something like this would actually offer upside when the stock market is flat and protect against downside while offering only slightly limiting upside in a bull market. Look at the example below:
+
+Let’s pretend the ABC index is at 100$. It drops 4%, or 4$, then returns to where it was at $100. In this scenario, if I owned 1 share of ABC, I would end up with a 0% gain. I’d start with $100 and have exactly $100 at the end.
+
+Now let’s say I own shares of a .75x leveraged ETF that tracks the ABC index. Let’s call this ETF ABCL. If I own $100 of ABCL, then when ABC drops by 4%, ABCL would drop 3%. I’d have 97$. But when ABC goes back up 4$, it actually grows by 4.17%. Therefore, ABCL would grow by 3.13%, which gives a total of $100.04, which is .04% above the underlying. Yeah, that’s not much, but in a flat market that’s at least something. If the market stays relatively flat over a 6-month period, those fractions of a percent would add up. Plus, there’s the downside protection. If an index drops 40% and returns to its previous high, .75x leverage puts you back at 105% at a minimum. There’s serious money to be made for anyone who can predict a big downturn.
+
+I’ve done a bit amount of digging, and there doesn’t seem to be anything like this. Why not?",0,28,investing,AAPL,https://reddit.com/r/investing/comments/1nahs5r/why_no_leveraged_etf_under_1x/
+2025-09-06 03:37:34,It's time for Broadcom to replace Tesla in the Mag 7,"After the most recent earnings report yesterday, including outstanding guidance, it's clear that Broadcom needs to be added to the Mag 8. Or even replace Tesla in the Mag 7.
+
+With respect to net income (first graph), Broadcom still lags Nvidia, Apple, and the four hyperscalers. However, it generated $18.9 billion in net income last year to Tesla's $5.8 billion. While both are given rich valuations (P/E ratios of 122 and 208), Broadcom's income streams are projected to grow exponentially while Tesla's have been contracting; while Tesla is projected to turn a corner, but unlike the other Mag companies, they consistently miss on street expectations, even as these expectations constantly get guided down.
+
+As far as price action, Tesla richly awarded its shareholders many years ago. But since being added to the S&P 500 nearly five years ago (second graph), it has severely lagged the broader index and trails all of its peers except for Amazon. Meanwhile, Broadcom has consistently rewarded its shareholders with nearly 7x returns in less than five years, handily trouncing all of the Mag 8 peers except for Nvidia.
+
+How about for year-to-date? Again (third graph), Broadcom is the leader at +32.66% YTD. Tesla brings up the rear at -10.74%.
+
+Like Nvidia, Microsoft, Alphabet, Amazon, and Meta, Broadcom is also a high margin tech company that fits the AI theme, with Apple also now making an entry into this space. Tesla is a low-margin automotive company with a high margin energy credits division and a highly speculative robotics play.",392,44,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1n9ijrj/its_time_for_broadcom_to_replace_tesla_in_the_mag/
+2025-09-06 02:58:46,S&P 500 | The Buffett Indicator is at 178%,"**S&P 500 Market Cap: $54.0 Trillion**  
+U.S. GDP: $30.3 Trillion  
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+The ""Buffett Indicator"" has been above 175% since 2022, and BRK has been a net seller of stocks for three years. Here is a closer look at how Mag 7 impacts this ratio, and why it could go even higher.
+
+**Magnificent 7 | Combined Market Cap is $19.2 Trillion (35.5%)**  
+***Ticker – Market Cap – TTM Revenue – P/S***  
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+NVDA, $4,058 Billion, $165 Billion (24.6x)  
+MSFT, $3,679 Billion, $281 Billion (13.1x)  
+AAPL, $3,557 Billion, $408 Billion (8.7x)  
+GOOG(L), $2,643 Billion, $371 Billion (7.1x)  
+AMZN, $2,477 Billion, $670 Billion (3.7x)  
+META, $1,642 Billion, $178 Billion (9.2x)  
+TSLA, $1,165 Billion, $93 Billion (12.5x)
+
+**The Other 493**
+
+Market Cap: $34.8 Trillion  
+TTM Revenue: $15.3 Trillion  
+TTM Price to Revenue = 2.3x
+
+**Conclusion:** Dollar for dollar, Magnificent revenues are valued at 600% to 1000% of the rest of the market, reflective of their market power and growth outlook. U.S. Industrial Policy has shifted to favor the largest and most powerful corporations, as they are enlisted in the economic statecraft of the Trump Administration. Google is allowed to stay intact. Apple will get waivers. NVIDIA can sell H20s with a revenue share.
+
+**Trade Deal with China:** If the Trump administration opens up China to Mag 7 . . . ???
+
+**Military Industrial Complex:** Will Google, Meta, Amazon, etc., leverage their massive fixed cost investments in compute by working with the U.S. military?
+
+Special Note on Tesla: \* All things equal, if Elon Musk maxes out his new pay package, TSLA could add another 2,100 bps to the Buffett Indicator",581,138,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1n9hlyx/sp_500_the_buffett_indicator_is_at_178/
+2025-09-05 19:50:51,Looks like Warren Buffett proved it was time for him to retire,"Just was noticing AAPL is having a good run and thought I'd look and see what price it was when BRK sold. For reference, AAPL is trading at $240 this morning, Buffett sold at $190-$200. So basically, BRK gave up a 25% gain so they could buy more 5% treasuries? Yikes.
+
+Buffett looked like a genius in April when the tariff's first hit but for the past 6 months the S&P 500 has beat BRK 10-to-1. He's still slightly ahead of the S&P 500 YTD but over the past 12 months the S&P 500 is up 18% compared to 9% for BRK. What's interesting is BRK actually had a good run against the S&P 500 for several years, which was largely timed along his ownership of AAPL.
+
+I understand a conglomerate like BRK sitting on cash is not necessarily the same as ""timing the market"" like us regular joes. But Warren said for years there were no good deals, while the market has continued to say otherwise.
+
+EDIT - I'm getting a lot of grief over this. But if you look at what WB has said in the recent past, what he did with AAPL goes against the grain of what has made BRK successful. In 2021 after selling his airline positions at a loss Buffet said ""When we sell something, very often it’s going to be our entire stake: We don’t trim positions. That’s just not the way we approach it any more than if we buy 100% of a business. We’re going to sell it down to 90% or 80%. If we like a business, we’re going to buy as much of it as we can and keep it as long as we can,” he added. “And when we change our mind we don’t take half measures.” Again that quote wasn't from the 80's, that was 4 years ago.",0,36,investing,AAPL,https://reddit.com/r/investing/comments/1n96la8/looks_like_warren_buffett_proved_it_was_time_for/
+2025-09-05 15:00:31,"r/Stocks Daily Discussion & Fundamentals Friday Sep 05, 2025","This is the daily discussion, so anything stocks related is fine, but the theme for today is on fundamentals, but if fundamentals aren't your thing then just ignore the theme.
+
+Some helpful day to day links, including news:
+
+* [Finviz](https://finviz.com/quote.ashx?t=spy) for charts, fundamentals, and aggregated news on individual stocks
+* [Bloomberg market news](https://www.bloomberg.com/markets)
+* StreetInsider news:
+  * [Market Check](https://www.streetinsider.com/Market+Check) - Possibly why the market is doing what it's doing including sudden spikes/dips
+  * [Reuters aggregated](https://www.streetinsider.com/Reuters) - Global news
+
+-----
+
+Most fundamentals are updated every 3 months due to the fact that corporations release earnings reports every quarter, so traders are always speculating at what those earnings will say, and investors may change the size of their holdings based on those reports.
+
+Expect a lot of volatility around earnings, but it usually doesn't matter if you're holding long term, but keep in mind the importance of earnings reports because a trend of declining earnings or a decline in some other fundamental will drive the stock down over the long term as well.
+
+But growth stocks don't rely so much on EPS or revenue as long as they beat some other metric like subscriber count:  Going from 1 million to 10 million subscribers means more revenue in the future.
+
+Value stocks do rely on earnings reports, investors look for wall street expectations to be beaten on both EPS & revenue.  You'll also find value stocks pay dividends, but never invest in a company solely for its dividend.
+
+
+See the following word cloud and click through for the wiki:
+
+[Market Cap - Shares Outstanding - Volume - Dividend - EPS - P/E Ratio - EPS Q/Q - PEG - Sales Q/Q - Return on Assets (ROA) - Return on Equity (ROE) - BETA - SMA - quarterly earnings](https://www.reddit.com/r/stocks/wiki/fundamentals-themed-post)
+
+If you have a basic question, for example ""what is EBITDA,"" then google ""investopedia EBITDA"" and click the Investopedia article on it; do this for everything until you have a more in depth question or just want to share what you learned.
+
+Useful links:
+
+* [Investopedia page](https://www.investopedia.com/fundamental-analysis-4689757/) on fundamental analysis including [Discounted Cash Flow](https://www.investopedia.com/university/dcf/) analysis; see [definition here](https://www.investopedia.com/terms/d/dcf.asp) and read [their PDF on the topic.](http://i.investopedia.com/inv/pdf/tutorials/fundamentalanalysis_intro.pdf)
+* [FINVIZ](https://finviz.com/quote.ashx?t=aapl) for fundamental data, charts, and aggregated news
+* [Earnings Whisper](https://www.earningswhispers.com/stocks/aapl) for earnings details
+
+See our past [daily discussions here.](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+%22r%2Fstocks+daily+discussion%22&restrict_sr=on&sort=new&t=all)  Also links for:  [Technicals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Atechnicals&restrict_sr=on&include_over_18=on&sort=new&t=all) Tuesday, [Options Trading](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Aoptions&restrict_sr=on&include_over_18=on&sort=new&t=all) Thursday, and [Fundamentals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Afundamentals&restrict_sr=on&include_over_18=on&sort=new&t=all) Friday.",24,450,stocks,AAPL,https://reddit.com/r/stocks/comments/1n90m50/rstocks_daily_discussion_fundamentals_friday_sep/
+2025-09-04 02:30:23,"An Apple a day, or some bull shit like that",I’m not fookin selling till this hits TEW SEXTY,266,18,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1n7quhu/an_apple_a_day_or_some_bull_shit_like_that/
+2025-09-03 07:49:49,Roast me - tech heavy hedge portfolio,"# Long Positions
+
+* AMZN – 11.34%
+* SHY – 12.91%
+* TTD – 8.28%
+* NVO – 7.00%
+* LULU – 6.28%
+* CME – 5.51%
+* WIX – 5.84%
+* XOM – 4.73%
+* TWLO – 4.81%
+* NET – 4.32%
+* MSFT – 4.19%
+* IBM – 4.03%
+* LMND – 4.03%
+* KD – 3.93%
+* MELI – 4.09%
+* IBIT – 3.59%
+* ONON – 3.75%
+* MNDY – 3.19%
+* TEVA – 3.05%
+* DDOG – 3.11%
+* NICE – 2.92%
+* PYPL – 2.90%
+* EME – 2.57%
+* CFLT – 2.47%
+* REGN – 2.41%
+* BABA – 2.51%
+* BAC – 2.10%
+* C – 2.00%
+* LMT – 1.89%
+* XYZ – 1.65%
+* INVZ – 1.38%
+
+# ⚠️ Short Positions
+
+* BA – 3.88%
+* DE – 3.57%
+* APP – 3.56%
+* WMT – 3.21%
+* IONQ – 2.65%
+* QBTS – 2.60%
+* PLTR – 2.59%
+* EXPI – 2.24%
+* BKNG – 2.32%
+* AAPL – 1.92%
+* TSLA – 2.07%
+* SPOT – 1.69%
+* IRBT – 1.41%
+* DASH – 1.52%
+* GRPN – 1.08%",0,34,investing,AAPL,https://reddit.com/r/investing/comments/1n72u9w/roast_me_tech_heavy_hedge_portfolio/
+2025-09-03 02:04:56,Time for 🍎 to 🪽,"Time for Apple to take stocks to new highs, let’s ride into next weeks events strong, still down 8% YTD, $260 End of September, $300 End of January ",20,16,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1n6usr7/time_for_to/
+2025-09-01 19:25:24,Ready to Consolidate: How Would You Simplify This Portfolio?,"On a monthly basis I I’ve been buying and holding a wide range of stocks, ETFs, and some crypto, but at this point my portfolio feels scattered and overly complicated. I’m interested in consolidating or simplifying my holdings and would appreciate any recommendations or tips from those who have gone through this process. How did you approach streamlining your portfolio? What did you focus on keeping or letting go? Any pitfalls to avoid?
+
+I know my crypto position is high but I stopped my monthly contributions until I’m at about 5%. 
+
+Stocks – 55.77%:
+- TSM, META, NVDA, AMZN, AMD, GOOGL, AAPL, SOFI, PLTR, UNH, CRSP, O
+
+ETFs – 24.41%:
+- QQQ, SCHD, VTI, ESPO, NUKZ, BND, TAN, DRIV, JEPI, QTUM, SPMO
+
+Crypto – 19.82%:
+- BTC, ETH, XRP",2,31,investing,AAPL,https://reddit.com/r/investing/comments/1n5pcmm/ready_to_consolidate_how_would_you_simplify_this/
+2025-08-31 20:38:32,"Week Recap: The month closed positive and extended winning streak 4-month. The S&P 500 had declined from 6,500 and broke 3-week winning streak. Rate cut hopes continues. August 25, 2025 – August 30, 2025","First of all, I don't want to be misunderstood. This heat map is weekly that it visualized via closing prices from August 22 to August 29.
+
+The S&P 500 completed higher +1.91% and extended winning streak to 4-month. Many people that including myself are expecting a negative August performance, but the stock market were heard good news and completed higher.
+
+On the weekly side, three important points were Nvidia's result, Q2 GDP, and PCE inflation.
+
+📊 Here are the S&P 500's month-by-month results for the last 5 month,
+
+Mar. 31 close at 5,611.90 - Apr. 30 close at 5,569.06 🔴 (-0.76%)
+
+Apr. 31 close at 5,569.06 - May. 30 close at 5,911.69 🟢 (+6.15%)
+
+May. 30 close at 5,911.90 - Jun. 30 close at 6,204.35 🟢 (+4.94%)
+
+Jun. 30 close at 6,204.35 - Jul. 31 close at 6,339.39 🟢 (+2.17%)
+
+Jul. 31 close at 6,339.39 - Aug. 29 close at 6,460.27 🟢 (+1.91%)
+
+📊 Here are the S&P 500's week-by-week results for the last 4 week,
+
+August 1 close at 6,238.01 - August 8 close at 6,389.45 🟢 (2.43%)
+
+August 8 close at 6,389.45 - August 15 close at 6,449.79 🟢 (0.94%)
+
+August 15 close at 6,449.79 - August 22 close at 6,466.91 🟢 (0.27%)
+
+August 22 close at 6,466.91 - August 29 close at 6,460.27 🔴 (-0.10%)
+
+🔸 Monday: Last Friday was the best performed day of the month. After this, the stock market opened slightly lower. China's Shangai Composite closed at the highest level since 2015. On the trade-war side, India announced will continue to buy Russian oil. Nvidia had released Q2 results on Wednesday. The market were waiting from Monday and completed lower. 🔴
+
+🔸 Tuesday: Trump removed Fed Governor Lise Cook from the Board of Governors. The stock market opened flat. Fed said governors may only be removed ""for cause"". Trump announced that EU, Japan and South Korea trade deals are done. Despite Fed independence concerns, the stock market closed higher. 🟢
+
+🔸 Wednesday: Nvidia released Q2 results after the market close. Also, Trump scheduled meeting with Bill Gates following Intel's move. The stock market opened flat as Tuesday. Trump imposed 50% tariff on India as punishment for buying Russian oil. The stock market closed higher before Nvidia's result. 🟢
+
+🔸 Thursday: Nvidia released Q2 results after the yesterday's market close. The company result beat expectations, but Data Center sales miss forecasts due to weaker in China. Also, Nvidia must permit from U.S. to sell AI chip to China and they're talking about this with U.S. Q2 GDP released and revised to 3.3% from 3.0%, but it still preliminary data. The stock market opened higher. This stronger economic growth pushed and finished above 6,500 for the first time. 🟢
+
+🔸 Friday: Core PCE inflation rose to 2.9% from 2.8% year-over-year. It came same with expectation, but it increased. Over the past 12 months, Core PCE inflation has ranged between 2.7% and 3.0%. The stock market opened slightly lower. During the session, 1-Year Inflation Expectation came at 4.8%. It decreased compare to last month from 4.9%. It seems trade-war panic are cooling. The stock market closed lower. 🔴
+
+It was a low volatility week. The S&P 500 tested 6,500. Gold rejoined the game with 4-day winning streak and it's again above $3,400. Unlike past 4 attempts, this time completed 2-day above.
+
+What do you think? What do you think? How was your week?",23,5,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1n4x5hc/week_recap_the_month_closed_positive_and_extended/
+2025-08-30 22:56:38,My 8yo is destroying my returns and beating the S&P,"Four years ago my 4yo daughter (now 8yo) started her UGMA account with just $200 and added $50/month. Today her account is worth $4,535.56, up +44.97% overall with an unrealized gain of +$1,390.97.
+
+Here’s how her top positions look right now:
+	•	NVDA – +$383.51 (+929.05%)
+	•	NFLX – +$418.00 (+458.53%)
+	•	CAT – +$46.53 (+88.01%)
+	•	GOOG – +$274.54 (+83.55%)
+	•	AAPL – +$59.88 (+79.60%)
+	•	MAR – +$39.44 (+75.69%)
+	•	AMZN – +$75.66 (+66.14%)
+	•	TSLA – +$34.91 (+46.69%)
+	•	K (Kellogg) – +$19.03 (+38.07%)
+
+For context, if she had just put the same money into the S&P 500, her account would be worth about $4,320 meaning she’s outperforming the index by roughly +5%. Even better, she’s beating me too since my own portfolio is about 2% below the index, she’s actually ahead of me by about +7%.
+
+My other daughter (5yo) who started hers a year ago with $200 initial and $50/mo is outperforming the index by 4% as well. I give up. I’m hiring them to manage my accounts. 
+
+Edit: Hilarious to me that this got flagged as misleading or unverified. I literally tried to post the image of the account with the same info above but this sub wouldn’t let me attach images. ",2581,397,stocks,AAPL,https://reddit.com/r/stocks/comments/1n47cuu/my_8yo_is_destroying_my_returns_and_beating_the_sp/
+2025-08-30 07:51:58,6 figures profit 3 years in a row 50%+ annual returns,Broke six figures trading profit 3 years in a row. Ask me anything. ,686,118,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1n3q60c/6_figures_profit_3_years_in_a_row_50_annual/
+2025-08-29 15:07:07,"Hi, freshly starting investing into stocks. I need advice on the following potential portfolios. I am torn between multiple different versions.","Hello, I am a 21-year-old male investor from Australia using Pearler as my broker platform of choice. My primary goals are:
+
+Long-term wealth accumulation (15-25+ year time horizon).
+High growth, prioritizing capital appreciation.
+A well-diversified portfolio to mitigate risk.
+Financial Independence / Retire Early (FIRE), with an ambition to eventually have my portfolio generate enough passive income to cover at least some of my living expenses (e.g., rent or groceries).
+
+I am looking for a second opinion on three potential portfolio allocations. My current portfolio looks really solid, but I've been considering multiple alternative drafts.
+Please provide a detailed analysis of each portfolio, including an assessment of its strengths, weaknesses, and suitability for my stated goals. Pay close attention to how each portfolio's asset choices affect the trade-off between capital growth and passive income. 
+
+I would also appreciate a final verdict on which portfolio is best for a young investor with these specific goals, as well as any general advice on rebalancing or asset management.
+
+Here are the portfolios:
+Portfolio 1 (Current)
+VAF (Vanguard Australian Fixed Interest Index ETF): 10%
+VAS (Vanguard Australian Shares Index ETF): 15%
+VGE (Vanguard FTSE Emerging Markets Shares ETF): 10%
+VGS (Vanguard MSCI Index International Shares ETF): 25%
+VOO (S&P 500 Vanguard ETF): 35%
+AMZN (Amazon.com Inc.): 1%
+MSFT (Microsoft Corporation): 2%
+NVDA (NVIDIA Corporation): 2%
+
+Portfolio 2 (Income-Focused Draft)
+VAF: 5%
+VAS: 10%
+VGE: 5%
+VGS: 10%
+VOO: 25%
+JEPQ (JPMorgan Nasdaq Equity Premium Income ETF): 10%
+SCHD (US Dividend Equity ETF Schwab): 20%
+AMZN: 5%
+MSFT: 5%
+NVDA: 5%
+
+Portfolio 3 (High-Risk Tech Draft)
+VAF: 3%
+VAS: 15%
+VGS: 20%
+VOO: 23%
+JEPI (JPMorgan Equity Premium Income ETF): 10%
+SCHD: 10%
+QQQ (Invesco QQQ Trust) or VGT (Vanguard Information Technology ETF): 5%
+SMH (VanEck Vectors Semiconductor ETF): 5%
+AAPL (Apple, Inc.): 3%
+MSFT: 3%
+NVDA: 3%
+
+Portfolio 4 (Revised Draft)
+VOO: 25%
+VGS: 15%
+VEA: 10%
+VGE: 7.5%
+VIG: 10%
+VNQ: 7.5%
+VAF: 5%
+VTIP: 5%
+JEPI: 5%
+SCHD: 5%
+
+",0,15,investing,AAPL,https://reddit.com/r/investing/comments/1n32vqy/hi_freshly_starting_investing_into_stocks_i_need/
+2025-08-29 15:00:16,"r/Stocks Daily Discussion & Fundamentals Friday Aug 29, 2025","This is the daily discussion, so anything stocks related is fine, but the theme for today is on fundamentals, but if fundamentals aren't your thing then just ignore the theme.
+
+Some helpful day to day links, including news:
+
+* [Finviz](https://finviz.com/quote.ashx?t=spy) for charts, fundamentals, and aggregated news on individual stocks
+* [Bloomberg market news](https://www.bloomberg.com/markets)
+* StreetInsider news:
+  * [Market Check](https://www.streetinsider.com/Market+Check) - Possibly why the market is doing what it's doing including sudden spikes/dips
+  * [Reuters aggregated](https://www.streetinsider.com/Reuters) - Global news
+
+-----
+
+Most fundamentals are updated every 3 months due to the fact that corporations release earnings reports every quarter, so traders are always speculating at what those earnings will say, and investors may change the size of their holdings based on those reports.
+
+Expect a lot of volatility around earnings, but it usually doesn't matter if you're holding long term, but keep in mind the importance of earnings reports because a trend of declining earnings or a decline in some other fundamental will drive the stock down over the long term as well.
+
+But growth stocks don't rely so much on EPS or revenue as long as they beat some other metric like subscriber count:  Going from 1 million to 10 million subscribers means more revenue in the future.
+
+Value stocks do rely on earnings reports, investors look for wall street expectations to be beaten on both EPS & revenue.  You'll also find value stocks pay dividends, but never invest in a company solely for its dividend.
+
+
+See the following word cloud and click through for the wiki:
+
+[Market Cap - Shares Outstanding - Volume - Dividend - EPS - P/E Ratio - EPS Q/Q - PEG - Sales Q/Q - Return on Assets (ROA) - Return on Equity (ROE) - BETA - SMA - quarterly earnings](https://www.reddit.com/r/stocks/wiki/fundamentals-themed-post)
+
+If you have a basic question, for example ""what is EBITDA,"" then google ""investopedia EBITDA"" and click the Investopedia article on it; do this for everything until you have a more in depth question or just want to share what you learned.
+
+Useful links:
+
+* [Investopedia page](https://www.investopedia.com/fundamental-analysis-4689757/) on fundamental analysis including [Discounted Cash Flow](https://www.investopedia.com/university/dcf/) analysis; see [definition here](https://www.investopedia.com/terms/d/dcf.asp) and read [their PDF on the topic.](http://i.investopedia.com/inv/pdf/tutorials/fundamentalanalysis_intro.pdf)
+* [FINVIZ](https://finviz.com/quote.ashx?t=aapl) for fundamental data, charts, and aggregated news
+* [Earnings Whisper](https://www.earningswhispers.com/stocks/aapl) for earnings details
+
+See our past [daily discussions here.](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+%22r%2Fstocks+daily+discussion%22&restrict_sr=on&sort=new&t=all)  Also links for:  [Technicals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Atechnicals&restrict_sr=on&include_over_18=on&sort=new&t=all) Tuesday, [Options Trading](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Aoptions&restrict_sr=on&include_over_18=on&sort=new&t=all) Thursday, and [Fundamentals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Afundamentals&restrict_sr=on&include_over_18=on&sort=new&t=all) Friday.",21,335,stocks,AAPL,https://reddit.com/r/stocks/comments/1n32rq3/rstocks_daily_discussion_fundamentals_friday_aug/
+2025-08-29 00:35:18,"GOOGL, AAPL, SNOW and Some SPY Gains over July and Aug'25.","The only 1 regret of getting scared when OPEN Dropped and sold it too early else I would have made another 20K on Open. But anyways.. Still have SNOW Left and will hold for a while.
+
+[Gains](https://preview.redd.it/hrvqqdswlvlf1.png?width=1398&format=png&auto=webp&s=1cb91476d93721676291478877c9ccae6ef56643)
+
+",14,5,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1n2l5og/googl_aapl_snow_and_some_spy_gains_over_july_and/
+2025-08-28 20:15:13,Spitball - 23 Year Old Male Portfolio,"Hello, 
+
+Please feel free to comment on this post with whatever thoughts you have. Hopefully related to my portfolio.  I appreciate the feedback. 
+
+**Holding**	**Portfolio %**
+
+Vanguard TSM Idx;ETF (ARCX:VTI)	0.326031224
+
+Schwab Str:US LC Gro ETF (ARCX:SCHG)	0.165351176
+
+Fidelity 500 Index Fund	0.163381955
+
+Fidelity International Index Fund	0.106132028
+
+Vanguard SC V I;ETF (ARCX:VBR)	0.096220254
+
+Schwab Str:US Div Eq ETF (ARCX:SCHD)	0.087913796
+
+Vanguard Tot I S;ETF (XNAS:VXUS)	0.054969566
+
+**Region**	**Portfolio %**
+
+Domestic Fund	0.838898406
+
+International Fund	0.161101594	
+
+**Holding**	**Yield**
+
+Vanguard TSM Idx;ETF (ARCX:VTI)	1.19%
+
+Schwab Str:US LC Gro ETF (ARCX:SCHG)	0.38%
+
+Fidelity 500 Index Fund	1.19%
+
+Fidelity International Index Fund	2.46%
+
+Vanguard SC V I;ETF (ARCX:VBR)	2.07%
+
+Schwab Str:US Div Eq ETF (ARCX:SCHD)	3.87%
+
+Vanguard Tot I S;ETF (XNAS:VXUS)	2.86%
+
+Average Portfolio Yield	3.04%
+
+**Holding**	**Expense Ratio**
+
+Vanguard TSM Idx;ETF (ARCX:VTI)	0.03
+
+Schwab Str:US LC Gro ETF (ARCX:SCHG)	0.04
+
+Fidelity 500 Index Fund	0.01
+
+Fidelity International Index Fund	0.03
+
+Vanguard SC V I;ETF (ARCX:VBR)	0.07
+
+Schwab Str:US Div Eq ETF (ARCX:SCHD)	0.06
+
+Vanguard Tot I S;ETF (XNAS:VXUS)	0.05
+
+Average Expense Ratio	0.04
+
+**Account**	**Portfolio %**
+
+Roth IRA 	55%
+
+Brokerage	27%
+
+401(k)	18%
+
+**Top 20 Holdings (Estimate)**
+
+Row Labels	Sum of Stock Holding % in Portfolio
+
+NVIDIA CORPORATION (XNAS:NVDA)	5.51%
+
+MICROSOFT CORPORATION (XNAS:MSFT)	5.01%
+
+APPLE INC. (XNAS:AAPL)	4.14%
+
+AMAZON INC. (XNAS:AMZN)	2.84%
+
+Meta Platforms, Inc. (XNAS:META)	2.16%
+
+BROADCOM INC. (XNAS:AVGO)	1.89%
+
+ALPHABET INC. (XNAS:GOOGL)	1.48%
+
+TESLA, INC. (XNAS:TSLA)	1.28%
+
+ALPHABET INC. (XNAS:GOOG)	1.19%
+
+BERKSHIRE HATHAWAY INC. (XNYS:BRK.B)	0.71%
+
+CHEVRON CORPORATION (XNYS:CVX)	0.38%
+
+CONOCOPHILLIPS (XNYS:COP)	0.38%
+
+PEPSICO, INC. (XNAS:PEP)	0.37%
+
+Altria Group, Inc. (XNYS:MO)	0.37%
+
+ABBVIE INC. (XNYS:ABBV)	0.37%
+
+THE HOME DEPOT, INC. (XNYS:HD)	0.36%
+
+TEXAS INSTRUMENTS INCORPORATED (XNAS:TXN)	0.36%
+
+MERCK & CO., INC. (XNYS:MRK)	0.35%
+
+CISCO SYSTEMS, INC. (XNAS:CSCO)	0.35%
+
+VISA INC. (XNYS:V)	0.34%",0,15,investing,AAPL,https://reddit.com/r/investing/comments/1n2e75j/spitball_23_year_old_male_portfolio/
+2025-08-28 06:33:08,It would be NVDA,,9846,287,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1n1ypbd/it_would_be_nvda/
+2025-08-28 03:15:03,Experience with AI-driven portfolio so far,"Hey everyone! I've decided to try something different and vibe-coded a portfolio management system. It's basically an LLM with a bunch of tools to design a portfolio for you according to your investment goal. I've been test-driving it for about 6 weeks, and here are my results so far.
+
+The goal was to build a moderate risk portfolio with some crypto exposure.
+
+Initially it gave me this:
+
+AAPL 5%  
+MSFT 5%  
+BND 10%  
+ICLN 5%  
+QQQ 10%  
+SCHD 10%  
+VNQ 5%  
+VTI 25%  
+VXUS 15%  
+ETH-USD, BTC-USD 5% each
+
+it went about 4% up so far. I got a little lucky with massive jump in ETH, at which point it suggested to rotate some of the profits into SGOV/BND, and reduce crypto exposure in general, so I'm down to about 6% crypto total.
+
+ICLN was a little surprising as a recommendation, considering the political climate, but it paid off so far, up about 7%. 
+
+Probably lucky timing as well, since the market was up in general. Actually the only losing investment was BTC-USD, down about 5%.
+
+The whole portfolio looks pretty conventional, which is probably not too surprising considering that LLM would likely give you middle-of-the-road advice.",0,4,investing,AAPL,https://reddit.com/r/investing/comments/1n1u5je/experience_with_aidriven_portfolio_so_far/
+2025-08-24 19:47:49,"Week Recap: Powell opens door to September rate cut and the S&P 500 broke 5-day lossing streak and extended winning streak to 3-week. August 18, 2025 – August 22, 2025","First of all, I don't want to be misunderstood. This heat map is weekly that it visualized via closing prices from August 15 to August 22.
+
+Last Friday, the S&P 500 closed lower and started a losing streak. This week, the stock market focused on Powell's speech from Monday.
+
+📊 Here are the S&P 500's week-by-week results for the last 4 week,
+
+July 25 close at 6,388.64 - August 1 close at 6,238.01 🔴 (-2.36%)
+
+August 1 close at 6,238.01 - August 8 close at 6,389.45 🟢 (2.43%)
+
+August 8 close at 6,389.45 - August 15 close at 6,449.79 🟢 (0.94%)
+
+August 15 close at 6,449.79 - August 22 close at 6,466.91 🟢 (0.27%)
+
+🔸 Monday: Last Friday, Trump and Putin met and Trump said ""Big progress on Russia. Stay tuned."", but given no details. The stock market opened flat. The stock market awaiting for Jackson Hole and Powell's speech this week. It was a quiet session. The stock market closed flat. The S&P 500 ended lower, but down just 0.01%. 🔴
+
+🔸 Tuesday: Trump said Putin and Zelenskiy will meet at undetermined location. U.S. and China trade war continues. Bessent said Nvidia will require a license for any new China chip. The stock market opened flat again. The license news triggered selling in Nasdaq. The stock market closed lower more than 0.5%. 🔴
+
+🔸 Wednesday: Trump continued to pressure on Powell for a rate cut. He said Powell is hurting the housing industry. In the United Kingdom, CPI released and rose 3.8%. It's highest since January 2024. The stock market opened flat after tech selloff yesterday. During the session, Fed minutes showed ""wait and see"" approach. In the last hour of session, tech selloff slowed down, but the stock market closed lower. 🔴
+
+🔸 Thursday: U.S. and EU released joint trade deal statement. U.S. caps EU auto & tech tariffs at 15%. Also, EU will invest $600B by 2028. Schmid said no rush to cut rates with inflation above target. The stock market opened lower. During the session, Fed's Navarro said Powell is so Anti-Trump, it's unsettling. On the other hand, Fed's Hammack said wouldn't see a case for September cut due to inflation trending up. The stock market closed lower ahead of Powell speech. 🔴
+
+🔸 Friday: It was came big day. The stock market awaited for a week and opened higher. Also, White House announced Trump to make announcement noon. Powell opens door to September rate cut. I surprised. The stock market surged. Trump said U.S. take 10% stake in Intel and new tariffs on furniture imports. Barclays shifted Fed rate cut forecast from December to September. The stock market closed higher over 1.5%. The S&P 500 broke 5-day losing streak. 🟢
+
+For a long time, Powell hadn'r given positive sign. This time was a big surprise and the stock market reacted very positively for a single day gaining. The S&P 500 gained more in a day more than first four days lost. The probability of September rate cut is 75% in CME FedWatch Tool, but there are still 24 days to meeting. I will continue to follow the 6,200 level for stop-loss point in my trading portfolio. I don't plan to sell my long-term portfolio for a long time yet.
+
+What do you think? What do you think? How was your week?
+
+❓ Note: Many people have asked where screenshots come from in my previous posts. I'm using Stock+ on iPhone and iPad. You can find it on the App Store. If you're using Android, I'm now sure if it's available, but you can try searching ""Stock Map"" or ""Heat Map"". ",57,6,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1mywrxj/week_recap_powell_opens_door_to_september_rate/
+2025-08-24 13:08:05,Trying to overhaul my IRA and taxable brokerage account with a focus on AI divestment,"I’m looking for a gut-check on a simple plan. I have an IRA (\~$80k) and a taxable brokerage (\~$267k) with Morgan Stanley. Both are managed accounts. Right now about 60% of the portfolio equity is effectively tied to big tech/AI (mag7). I’d like to cut that concentration, move to a fund-only setup, and keep costs low. Also somewhat of a hedge towards AI bubble burst.
+
+Target mix (household level)
+
+* 75% U.S. large cap
+   * 50% core (S&P 500 or total market: VOO/VTI or equivalents)
+   * 25% “top-7 light” allocation to reduce reliance on AAPL, MSFT, GOOGL, AMZN, NVDA, META, TSLA (leaning XMAG; open to RSP if that’s cleaner)
+* 25% diversifiers
+   * 10% value (VTV or IWD)
+   * 5% mid cap (VO or IJH)
+   * 4% small cap (VB or IJR)
+   * 6% international (VXUS or IXUS)
+
+How I’d implement
+
+* IRA: start with XMAG only (no S&P/total market in IRA) to cut the mega-cap tilt fast with no tax hit. 
+* Taxable: keep the S&P/total-market core (VOO/VTI) and systematically exit all single-stock positions, prioritizing the big tech names first. Do it tax-sensitively with about $10–15k per year in realized gains, have dividends go to cash to fund the new ETFs, and aim to finish in roughly three years.
+
+My rationale for this vs just holding S&P 500?
+
+* Keeps broad U.S. exposure but dials down single-name risk.
+* XMAG (or equal-weight) helps with the current top-heavy market.
+* The diversifier slice is pretty boilerplate imo. 
+
+Questions:
+
+1. Does this combo (core + XMAG + value/mid/small/international) seem like a sensible way to cut big-tech exposure? Not a full divestment (though I'd like to - it's too risky of a bet), but a reduction in overexposure.
+2. For placement, would you park value/mid/small in the IRA and leave international in taxable for the foreign tax credit, or is that not worth optimizing?
+3. Is \~$10–15k per year in realized gains and a \~3-year glidepath a reasonable way to unwind single stocks in taxable?
+4. End stage I'd like to remove the ""managed"" signifier from these two accounts entirely. Has anyone had luck asking for a reduced brokerage fee or flat/retainer model for the advisors? How would you recommend I broach this full strategy with them?
+5. Should I deploy something similar with my 403b (if the available funds allow)?
+6. Anything else I'm missing?",21,8,investing,AAPL,https://reddit.com/r/investing/comments/1mypdyp/trying_to_overhaul_my_ira_and_taxable_brokerage/
+2025-08-24 10:07:04,$AAPL toward its new ATH. Wyckoff confirms that,"From a technical perspective, $AAPL is preparing for a new ATH.  
+My analysis is based only on technicals, so you won't find anything related to the fundamental of the Company.
+
+[$AAPL 12M Chart](https://www.tradingview.com/x/Qd76QvMN/) \- This is the highest timeframe we have access to and we don't need anything else.  
+Bias is super bullish since price is trending nicely above the EMAs (5-10-20).
+
+[$AAPL 10W Chart](https://www.tradingview.com/x/q1qZ0bMf/) \- In the 10W chart, we can see price sweeping below the 20 EMA (green one). That is usually a sign that an [Accumulation](https://www.tradingview.com/x/tUSS3XGd/) is taking place. Since we are taking in consideration Wyckoff cycles for this analysis, someone could argue that, currently, we are in a [Re-accumulation 2](https://www.tradingview.com/x/ocRH2uyi/) instead of in a new forming cycle. That could be true because both are valid, it depends on how we decide to see charts. Anyway, price is showing bullishness
+
+[$AAPL 1W Chart](https://www.tradingview.com/x/6w2dPABd/) \- In the Weekly chart, the price has just come out of an accumulation and currently it's possible we are about to form the first Re-accumulation. I'm expecting price to form at least another indecision candle (whether it will be an inside candle or a lower candle that hits the 5 or 10 EMA) to confirm a solid re-accumulation. If price manages to break that high (black line) it is very likely that price will reach another ATH in 3-6 months
+
+This is not financial advice, obviously.  
+Just want to share with you what I see on the charts
+
+\- Alessio",0,20,investing,AAPL,https://reddit.com/r/investing/comments/1mymdrx/aapl_toward_its_new_ath_wyckoff_confirms_that/
+2025-08-22 20:27:06,Let’s Goooooll,,65,27,wallstreetbets,AAPL,https://reddit.com/r/wallstreetbets/comments/1mx8rri/lets_goooooll/
+2025-08-22 15:00:31,"r/Stocks Daily Discussion & Fundamentals Friday Aug 22, 2025","This is the daily discussion, so anything stocks related is fine, but the theme for today is on fundamentals, but if fundamentals aren't your thing then just ignore the theme.
+
+Some helpful day to day links, including news:
+
+* [Finviz](https://finviz.com/quote.ashx?t=spy) for charts, fundamentals, and aggregated news on individual stocks
+* [Bloomberg market news](https://www.bloomberg.com/markets)
+* StreetInsider news:
+  * [Market Check](https://www.streetinsider.com/Market+Check) - Possibly why the market is doing what it's doing including sudden spikes/dips
+  * [Reuters aggregated](https://www.streetinsider.com/Reuters) - Global news
+
+-----
+
+Most fundamentals are updated every 3 months due to the fact that corporations release earnings reports every quarter, so traders are always speculating at what those earnings will say, and investors may change the size of their holdings based on those reports.
+
+Expect a lot of volatility around earnings, but it usually doesn't matter if you're holding long term, but keep in mind the importance of earnings reports because a trend of declining earnings or a decline in some other fundamental will drive the stock down over the long term as well.
+
+But growth stocks don't rely so much on EPS or revenue as long as they beat some other metric like subscriber count:  Going from 1 million to 10 million subscribers means more revenue in the future.
+
+Value stocks do rely on earnings reports, investors look for wall street expectations to be beaten on both EPS & revenue.  You'll also find value stocks pay dividends, but never invest in a company solely for its dividend.
+
+
+See the following word cloud and click through for the wiki:
+
+[Market Cap - Shares Outstanding - Volume - Dividend - EPS - P/E Ratio - EPS Q/Q - PEG - Sales Q/Q - Return on Assets (ROA) - Return on Equity (ROE) - BETA - SMA - quarterly earnings](https://www.reddit.com/r/stocks/wiki/fundamentals-themed-post)
+
+If you have a basic question, for example ""what is EBITDA,"" then google ""investopedia EBITDA"" and click the Investopedia article on it; do this for everything until you have a more in depth question or just want to share what you learned.
+
+Useful links:
+
+* [Investopedia page](https://www.investopedia.com/fundamental-analysis-4689757/) on fundamental analysis including [Discounted Cash Flow](https://www.investopedia.com/university/dcf/) analysis; see [definition here](https://www.investopedia.com/terms/d/dcf.asp) and read [their PDF on the topic.](http://i.investopedia.com/inv/pdf/tutorials/fundamentalanalysis_intro.pdf)
+* [FINVIZ](https://finviz.com/quote.ashx?t=aapl) for fundamental data, charts, and aggregated news
+* [Earnings Whisper](https://www.earningswhispers.com/stocks/aapl) for earnings details
+
+See our past [daily discussions here.](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+%22r%2Fstocks+daily+discussion%22&restrict_sr=on&sort=new&t=all)  Also links for:  [Technicals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Atechnicals&restrict_sr=on&include_over_18=on&sort=new&t=all) Tuesday, [Options Trading](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Aoptions&restrict_sr=on&include_over_18=on&sort=new&t=all) Thursday, and [Fundamentals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Afundamentals&restrict_sr=on&include_over_18=on&sort=new&t=all) Friday.",15,567,stocks,AAPL,https://reddit.com/r/stocks/comments/1mx1ueh/rstocks_daily_discussion_fundamentals_friday_aug/
+2025-08-20 18:20:09,Think I’m gonna sell half of my SOXX for some BATT,"Brand new to this, have been lurking here and keeping up with yahoo finance, chatgpt, friends who know more than me, etc. I have very very little in anything rn, just hoping to contribute $5k each year (insert laugh track), really just trying to learn and hoping for my money to grow.
+
+Portfolio is roughly:
+60% FXAIX
+25% SOXX
+5% ASML
+5% GOOGL
+3% AAPL
+2% NVD (soxx tilt🤪)
+
+I’ve been DACing since july and will continue to do so. If i can contribute more than $5k/yr I will but I’m a phd student so ¯\_(ツ)_/¯. I did some research on heavy hype waves and compared today’s AI with video game boom, PCs, dot com, smartphones, etc. I’m not ""bearish"" on AI I just think it might make sense to diversify a bit. And I’m more interested in the next 5-10-15 years (in that order) than anything beyond. It looks like a good time to buy BATT to, just from its max curve. What do you think? Roast me!!!!!!",4,2,stocks,AAPL,https://reddit.com/r/stocks/comments/1mvdwlw/think_im_gonna_sell_half_of_my_soxx_for_some_batt/
+2025-08-17 19:34:39,"Week Recap: PPI inflation made a huge negative surprise. Inflation expectations rose. Rate cut hopes continued to support the market. The S&P 500 extended winning streak to 2-week. August 11, 2025 – August 15, 2025","First of all, I don't want to be misunderstood. This heat map is weekly that it visualized via closing prices from August 8 to August 15.
+
+This week's key economical datas released like CPI, PPI, inflation expectations. The week started quiet, but PPI made a huge negative surprise.
+
+📊 Here are the S&P 500's week-by-week results for the last 4 week,
+
+July 18 close at 6,296.79 - July 25 close at 6,388.64 🟢 (1.46%)
+
+July 25 close at 6,388.64 - August 1 close at 6,238.01 🔴 (-2.36%)
+
+August 1 close at 6,238.01 - August 8 close at 6,389.45 🟢 (2.43%)
+
+August 8 close at 6,389.45 - August 15 close at 6,449.79 🟢 (0.94%)
+
+🔸 Monday: The weekend and pre-market were quiet. In the semiconductor sector, $NVDA and $AMD will pay 15% of China Chip sales revenue to U.S. The stock market opened flat. In the session, Trump announced two important things about tariffs that are deadline with China was extended 90 days and gold will not be tariffed. The stock market closed slightly lower. 🔴
+
+🔸 Tuesday: Before the session, CPI inflation was released and rose 0.2%. Core CPI inflation rose 0.3% month-over-month and there was expectation. However, CPI increased 2.7% year-over-year and expectation was 2.8%. As a result, the probability of rate cut rose over 90% in CME FedWatch Tool. The stock market opened higher. The S&P 500 jumped over 6,427 that is the all-time high value from July 31. Trump had continued to want to lower interest rate. The White House announced Trump and Putin will meet one-on-one on Friday. The S&P 500 closed above 6,400 for the first time ever. 🟢
+
+🔸 Wednesday: Before the session, Scott Bessent said he expected Fed to begin rate cuts in September with 50 bps. Also, he wants that should be 150 or 175 bps lower now. The stock market opened higher. The probability of a September rate cut rose to 99.8% in CME FedWatch Tool. The stock market closed slightly higher. 🟢
+
+🔸 Thursday: Today is PPI data day. Expectations were close to CPI, but it came in with a huge negative surprise. PPI rose 0.9% month-over-month and it is biggest monthly increase since June 2022. Core PPI rose as PPI and it is biggest monthly increase since March 2022. Core PPI rose 3.7% year-over-year. Sure, the stock market opened lower, but the stock market recovered losses in the final hour. Trump said I think Putin and Zelenskiy will make peace. The S&P 500 closed higher, but only by 0.02%. 🟢
+
+🔸 Friday: Warrenn Buffett's Berkshire Hathaway disclosed a stake in UnitedHealth Group. Also, New York Manifacturing data rose 11.9 in August. The stock market opened higher. 20 companies of Dow 30 were positive. During the session, Michigan released inflation expectations and 1-year rose to 4.9% from 4.5%. The stock market lost opening earnings and closed lower. It broken 3-day winning streak. 🔴
+
+Despite the negative datas, the rate cut hopes continue to support the indices. I had expected that we would not break above 6,247 level in August, but we closed higher so far. I will follow the 6,200 level for stop-loss point in my trading portfolio.
+
+What do you think? What do you think? How was your week?
+
+❓ Note: Many people have asked where screenshots come from in my previous posts. I'm using Stock+ on iPhone and iPad. You can find it on the App Store. If you're using Android, I'm now sure if it's available, but you can try searching ""Stock Map"" or ""Heat Map"". ",52,26,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1msrs5u/week_recap_ppi_inflation_made_a_huge_negative/
+2025-08-16 19:51:39,One of the most promising stocks for August 2025,"Hello everyone! Today I would like to share with you my next investment. Previously, I shared my investment in AAPL, which yielded a pretty good profit, and I hope to do well this time too.
+
+**In short, I will be buying** ***UNH (UnitedHealth Group Incorporated)*** **for several reasons:**
+
+1. It is a stable and profitable sector.
+
+2. The price has fallen quite a bit earlier and now has growth potential.
+
+3. Good financial performance for this year and last year.
+
+4. The tools I constantly use for analysis have shown that this will be a good entry point.
+
+
+
+**What free tools do I use?**
+
+1. [https://finance.yahoo.com/quote/UNH/](https://finance.yahoo.com/quote/UNH/) \- Yahoo Finance is great for analyzing financial statements and other indicators
+
+2. [https://investor.iqtrend.com/screener/](https://investor.iqtrend.com/screener/) \- Free screener for finding buy/sell signals for stocks, indices, etc.
+
+3. [https://www.perplexity.ai/](https://www.perplexity.ai/) \- AI for analyzing news and other information about a specific stock or an entire sector
+
+I hope this information was useful and will help someone. Please consider it food for thought rather than financial advice. Everyone takes responsibility for their own investment risks, so do your own research.",0,13,investing,AAPL,https://reddit.com/r/investing/comments/1mrwmxj/one_of_the_most_promising_stocks_for_august_2025/
+2025-08-16 02:14:11,Index Fund Investing Question,"Just finished watching Hank Green's video on how he is changing his investing (https://www.youtube.com/watch?v=VZMFp-mEWoM) and wanted to get your thoughts on it. Mainly, I am interested in his point of the top 10 companies of SP500 (FXAIX for me) index funds representing 40% of the fund. Of that 40% there is a lot of tech exposure (NCDA, MSFT, AAPL, META, AVGO, GOOGL).
+
+Total Market index funds (ex. FSKAX) has the identical top 10 holds that make up 33% of the portfolio. Would it be prudent to add mid cap/small cap index funds or international for diversification?
+
+Curious to get your thoughts on this!
+
+  
+Edit: forgot to mention that my portfolio is currently not just held in SP500. My portfolio is 80% Total market, 15% or so international and the 5% bonds ",0,8,investing,AAPL,https://reddit.com/r/investing/comments/1mr9s2g/index_fund_investing_question/
+2025-08-15 20:18:58,Consolidating my portfolio,"Hello folks,
+
+Apart from SPY and BRK.B, I also own 10 individual stocks. I used to own QQQ, but I decided to sell all of it and pick my own tech stocks instead. 
+
+I was thinking of keeping them to a minimum, but I have now 10 individual stocks. I think it’s too much and I want to consolidate and have like 5-6 instead.
+
+What would you sell (from this list) and what would you buy (preferably from this list, because I wanna decrease the number of stocks) using the proceeds from the sales:
+
+AAPL
+AMZN
+CRWD
+GOOG
+META
+NBIS
+NFLX
+NVDA
+SMCI
+SOUN",3,5,investing,AAPL,https://reddit.com/r/investing/comments/1mr00ju/consolidating_my_portfolio/
+2025-08-15 15:00:31,"r/Stocks Daily Discussion & Fundamentals Friday Aug 15, 2025","This is the daily discussion, so anything stocks related is fine, but the theme for today is on fundamentals, but if fundamentals aren't your thing then just ignore the theme.
+
+Some helpful day to day links, including news:
+
+* [Finviz](https://finviz.com/quote.ashx?t=spy) for charts, fundamentals, and aggregated news on individual stocks
+* [Bloomberg market news](https://www.bloomberg.com/markets)
+* StreetInsider news:
+  * [Market Check](https://www.streetinsider.com/Market+Check) - Possibly why the market is doing what it's doing including sudden spikes/dips
+  * [Reuters aggregated](https://www.streetinsider.com/Reuters) - Global news
+
+-----
+
+Most fundamentals are updated every 3 months due to the fact that corporations release earnings reports every quarter, so traders are always speculating at what those earnings will say, and investors may change the size of their holdings based on those reports.
+
+Expect a lot of volatility around earnings, but it usually doesn't matter if you're holding long term, but keep in mind the importance of earnings reports because a trend of declining earnings or a decline in some other fundamental will drive the stock down over the long term as well.
+
+But growth stocks don't rely so much on EPS or revenue as long as they beat some other metric like subscriber count:  Going from 1 million to 10 million subscribers means more revenue in the future.
+
+Value stocks do rely on earnings reports, investors look for wall street expectations to be beaten on both EPS & revenue.  You'll also find value stocks pay dividends, but never invest in a company solely for its dividend.
+
+
+See the following word cloud and click through for the wiki:
+
+[Market Cap - Shares Outstanding - Volume - Dividend - EPS - P/E Ratio - EPS Q/Q - PEG - Sales Q/Q - Return on Assets (ROA) - Return on Equity (ROE) - BETA - SMA - quarterly earnings](https://www.reddit.com/r/stocks/wiki/fundamentals-themed-post)
+
+If you have a basic question, for example ""what is EBITDA,"" then google ""investopedia EBITDA"" and click the Investopedia article on it; do this for everything until you have a more in depth question or just want to share what you learned.
+
+Useful links:
+
+* [Investopedia page](https://www.investopedia.com/fundamental-analysis-4689757/) on fundamental analysis including [Discounted Cash Flow](https://www.investopedia.com/university/dcf/) analysis; see [definition here](https://www.investopedia.com/terms/d/dcf.asp) and read [their PDF on the topic.](http://i.investopedia.com/inv/pdf/tutorials/fundamentalanalysis_intro.pdf)
+* [FINVIZ](https://finviz.com/quote.ashx?t=aapl) for fundamental data, charts, and aggregated news
+* [Earnings Whisper](https://www.earningswhispers.com/stocks/aapl) for earnings details
+
+See our past [daily discussions here.](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+%22r%2Fstocks+daily+discussion%22&restrict_sr=on&sort=new&t=all)  Also links for:  [Technicals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Atechnicals&restrict_sr=on&include_over_18=on&sort=new&t=all) Tuesday, [Options Trading](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Aoptions&restrict_sr=on&include_over_18=on&sort=new&t=all) Thursday, and [Fundamentals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Afundamentals&restrict_sr=on&include_over_18=on&sort=new&t=all) Friday.",9,280,stocks,AAPL,https://reddit.com/r/stocks/comments/1mqst8f/rstocks_daily_discussion_fundamentals_friday_aug/
+2025-08-13 20:15:09,90% of investment is in AAPL,"My wife and I bought Apple and our cost basis is $28. We have roughly 24k earned from this investment. The growth has obviously slowed but it’s still paying dividends and is pretty safe but I want to continue to grow this aggressively. We really don’t have much for investments so I would like to use this money to help us get to a larger down payment on a new home. That larger down payment is $100k-$150k. 
+
+I will be 40 in September. I make around $200-250k a year and I’m the only income for the household at the moment. Wife is finishing masters program that we are cashflowing. No outstanding debts besides our primary mortgage and we have nearly $500k in equity with, we plan to rent it once we have a down payment for new home. 2 kids in public school (age 6 and 8). I have a few retirement accounts in which I am contributing.
+
+Happy to answer any questions. This is my first post hopefully I hit the common questions.
+
+ ",0,54,investing,AAPL,https://reddit.com/r/investing/comments/1mp6fpt/90_of_investment_is_in_aapl/
+2025-08-13 00:19:12,I just sold a decent amount of stock..,"32, $890k networth, I decided to be a little manic and sell a good amount of stock today. 
+
+I sold: 
+
+APLD +70%
+
+NBIS +90%
+
+ALAB +150%
+
+RDDT +90%
+
+ONDS +100%
+
+SMCI +10% (small position)
+
+That now puts me at 32% cash, not sure why I'm sharing, just thought I would, I see a lot of repetitive information on here, so I thought I would share something new. 
+
+I also started a position in Dow Chemical, just 100 shares, but yeah
+
+I thought about selling some $HOOD and possibly my $META position, but I've always told myself that those are my lifers, so not sure if I will or not. Might sell some $HOOD tomorrow if it pops when they release their July numbers. 
+
+The list above were all stocks that I sold today. 
+
+Within the last 3 months I've sold
+
+$QQQ +60%
+
+$ARKW +120%
+
+$NVDA +270%
+
+$VRT +40%
+
+$AAPL +40%
+
+Those are slight approximations, I hate how Fidelity doesn't show you the total gain on closed positions, but yeah. 
+
+Not sure what I'll do with the cash, moved most of it to $SGOV, so $175k in $SGOV, 25k in Fidelity that I will slowly buy positions with and then like $87k in Robinhood cash position.
+
+",0,114,stocks,AAPL,https://reddit.com/r/stocks/comments/1mohbkg/i_just_sold_a_decent_amount_of_stock/
+2025-08-12 09:31:46,What’s the first stock you ever bought and what did you learn from it?,"Was it a well-researched decision or more of an “I like the company” kind of thing? How did it work out in the end?  
+  
+For me, it was AAPL back when I barely knew what a P/E ratio was. I just liked their products and figured the stock would do well. Luckily it worked out, but looking back, it was pure luck rather than skill. ",24,65,investing,AAPL,https://reddit.com/r/investing/comments/1mnynih/whats_the_first_stock_you_ever_bought_and_what/
+2025-08-09 19:37:46,"Week Recap: India tariffs, Fed changes, ISM services data. Nasdaq closed at a new all-time high. August 4, 2025 – August 8, 2025","First of all, I don't want to be misunderstood. This heat map is weekly that it visualized via closing prices from August 1 to August 8.
+
+After the August 1's week, the stock market turned higher again. The S&P 500's highest level was 6,427 on July 31. It has not reach yet, but it jumped from the lowest level of 6,212 on August 1. It closed this week at 6,389.
+
+📊 Here are the S&P 500's week-by-week results for the last 4 week,
+
+July 11 close at 6,259.75 - July 18 close at 6,296.79 🟢 (0.59%)
+
+July 18 close at 6,296.79 - July 25 close at 6,388.64 🟢 (1.46%)
+
+July 25 close at 6,388.64 - August 1 close at 6,238.01 🔴 (-2.36%)
+
+August 1 close at 6,238.01 - August 8 close at 6,389.45 🟢 (2.43%)
+
+🔸 Monday: After Friday's selloff, the stock market attempted a rebound and opened higher around 0.5%. Before the session, Trump said will announce new statistician in next 3-4 days. But, it has not been announced yet. Second important topic was India's tariffs due to oil purchases from Russia. Trump continued to threaten to raise tariffs. The interest rate cut possibility in September is getting stronger, so the stock market had spent positive day. 🟢
+
+🔸 Tuesday: Before the session, Trump made two important announcements. The first one was about China. He said we're getting very close to a deal, but it still just a verbal statement yet. The second one was Bessent declined consideration for Fed Chair. Bessent wants to stay where he is. The session opened higher. During the session, ISM services data was released and weaker than expected results pulled to down on the stock market. The S&P 500 closed lower 0.5%. 🔴
+
+🔸 Wednesday: Before the session, the news flow was quiet. Trump said will decide on Fed Governor decision in this week. The stock market opened higher. During the session, U.S. announced to impose 25% tariffs on Indian imports starting August 27. India said additional tariffs are ""Unfair, unjustified, unreasonable"". Despite this, the stock market closed higher. 🟢
+
+🔸 Thursday: Initial jobless claims data came 226K and it's highest level for 4-week. It's slightly negative. Outside the U.S., Bank of England had been cut rates to 4% from 4.25%. The stock market opened higher. On the other hand, Gold reached critical levels at $3,400. Lutnick said U.S. likely to extend China deadline for another 90 days. It seems that China will continue a main topic in 2025. The market lost opening earnings after Governor Christopher Waller has emerged as a leading candidate to replace Jerome Powell. Trump signed order allowing private equity about 401(k). Also, Trump said 100% tariff on all semiconductors coming in to U.S. It was a busy day. The stock market closed mixed. The Nasdaq ended higher. The S&P 500 closed lower, but it's only 0.06%. 🔴
+
+🔸 Friday: Trump announced Stephen Miran will replace outgoing governor Adriana Kugler until Jan. 31, 2026. The stock market opened higher. The session was quiet. Nasdaq closed at a new all-time high. 🟢
+
+There was no major economic data this week. ISM services made some volatility on Tuesday, but it was limited. I'm happy to turned from around 6,200 because I would close my trading positions if the S&P 500 closed below the previous high of 6,147. Our next target will be highest level 6,427. I believe that we may not break in first attempt. I still expect a bit volatility in August. After the September, I'm still optimistic. 
+
+What do you think? What do you think? How was your week?
+
+❓ Note: Many people have asked where screenshots come from in my previous posts. I'm using Stock+ on iPhone and iPad. You can find it on the App Store. If you're using Android, I'm now sure if it's available, but you can try searching ""Stock Map"" or ""Heat Map"". ",34,2,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1mlqbid/week_recap_india_tariffs_fed_changes_ism_services/
+2025-08-08 18:37:18,"Move a large amount of money into the stock market now, or wait until fall in case of a market correction?","In my rollover IRA, I have about 50k in a Schwab Prime Advantage Money Fund (SWVXX). (I put the money in there last month after transferring it from a previous 403b.) I wonder if I should start putting that money into ETFs (VOO, VTI) or individual stocks (BRK/B, MSFT, AAPL) to get more growth, but I also wonder whether I should wait for fall to do so, as many are anticipating a market correction due to the lack of job growth, interest rates being cut, etc. 
+
+Another wrinkle is that I **may** move to Europe within the next year (though it's still quite unclear), and if I do so I will have to switch from ETFs to individual stocks due to taxes in my target country (essentially, they'll tax the shit out of foreign ETF gains whereas the taxes on foreign-held individual stocks are at the normal rate). 
+
+Any advice, input, thoughts would be welcome! ",0,23,investing,AAPL,https://reddit.com/r/investing/comments/1mkuq5z/move_a_large_amount_of_money_into_the_stock/
+2025-08-08 15:00:31,"r/Stocks Daily Discussion & Fundamentals Friday Aug 08, 2025","This is the daily discussion, so anything stocks related is fine, but the theme for today is on fundamentals, but if fundamentals aren't your thing then just ignore the theme.
+
+Some helpful day to day links, including news:
+
+* [Finviz](https://finviz.com/quote.ashx?t=spy) for charts, fundamentals, and aggregated news on individual stocks
+* [Bloomberg market news](https://www.bloomberg.com/markets)
+* StreetInsider news:
+  * [Market Check](https://www.streetinsider.com/Market+Check) - Possibly why the market is doing what it's doing including sudden spikes/dips
+  * [Reuters aggregated](https://www.streetinsider.com/Reuters) - Global news
+
+-----
+
+Most fundamentals are updated every 3 months due to the fact that corporations release earnings reports every quarter, so traders are always speculating at what those earnings will say, and investors may change the size of their holdings based on those reports.
+
+Expect a lot of volatility around earnings, but it usually doesn't matter if you're holding long term, but keep in mind the importance of earnings reports because a trend of declining earnings or a decline in some other fundamental will drive the stock down over the long term as well.
+
+But growth stocks don't rely so much on EPS or revenue as long as they beat some other metric like subscriber count:  Going from 1 million to 10 million subscribers means more revenue in the future.
+
+Value stocks do rely on earnings reports, investors look for wall street expectations to be beaten on both EPS & revenue.  You'll also find value stocks pay dividends, but never invest in a company solely for its dividend.
+
+
+See the following word cloud and click through for the wiki:
+
+[Market Cap - Shares Outstanding - Volume - Dividend - EPS - P/E Ratio - EPS Q/Q - PEG - Sales Q/Q - Return on Assets (ROA) - Return on Equity (ROE) - BETA - SMA - quarterly earnings](https://www.reddit.com/r/stocks/wiki/fundamentals-themed-post)
+
+If you have a basic question, for example ""what is EBITDA,"" then google ""investopedia EBITDA"" and click the Investopedia article on it; do this for everything until you have a more in depth question or just want to share what you learned.
+
+Useful links:
+
+* [Investopedia page](https://www.investopedia.com/fundamental-analysis-4689757/) on fundamental analysis including [Discounted Cash Flow](https://www.investopedia.com/university/dcf/) analysis; see [definition here](https://www.investopedia.com/terms/d/dcf.asp) and read [their PDF on the topic.](http://i.investopedia.com/inv/pdf/tutorials/fundamentalanalysis_intro.pdf)
+* [FINVIZ](https://finviz.com/quote.ashx?t=aapl) for fundamental data, charts, and aggregated news
+* [Earnings Whisper](https://www.earningswhispers.com/stocks/aapl) for earnings details
+
+See our past [daily discussions here.](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+%22r%2Fstocks+daily+discussion%22&restrict_sr=on&sort=new&t=all)  Also links for:  [Technicals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Atechnicals&restrict_sr=on&include_over_18=on&sort=new&t=all) Tuesday, [Options Trading](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Aoptions&restrict_sr=on&include_over_18=on&sort=new&t=all) Thursday, and [Fundamentals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Afundamentals&restrict_sr=on&include_over_18=on&sort=new&t=all) Friday.",8,373,stocks,AAPL,https://reddit.com/r/stocks/comments/1mkqnex/rstocks_daily_discussion_fundamentals_friday_aug/
+2025-08-08 03:06:35,I’m seriously considering consolidating my entire portfolio into Apple (AAPL),"So here’s what I’m wrestling with:
+Why shouldn’t I sell my Amazon and AMD positions and go all-in on Apple? ( I already got some apple shares ) 
+Am I overlooking some major risk with Apple that others see?
+Is this level of concentration just asking for trouble or is it conviction?
+Apple feels “boring,” but is boring what wins?
+Would I regret not having exposure to AMD’s AI upside or Amazon’s cloud/growth potential in 5 years?
+Is Apple too big to generate the same returns going forward?",0,38,stocks,AAPL,https://reddit.com/r/stocks/comments/1mkcur7/im_seriously_considering_consolidating_my_entire/
+2025-08-07 22:30:36,I don’t Understand How to get Dividends,"(26F) I opened a traditional IRA on the App Public. I only got dividends once. I’ve never invested before but I thought I’d start. 
+
+I’ve contributed $314 and my portfolio value is at $404
+
+Here’s what I’ve invested in (in no particular order) : 
+	1.Apple (AAPL) 2.Palantir Technologies (PLTR) 3.NVIDIA (NVDA) 4.Amazon (AMZN) 5.Alphabet (GOOGL) 6.Vanguard S&P 500 ETF (VOO) 7.Schwab U.S. Large-Cap Growth ETF (SCHG) 8.Tesla (TSLA) 9.Microsoft (MSFT) 10.Meta (META) 11.JPMorgan Chase & Co (JPM) 12.Rigetti Computing (RGTI) 13.Chime Financial Inc (CHYM)
+",0,14,investing,AAPL,https://reddit.com/r/investing/comments/1mk5l2q/i_dont_understand_how_to_get_dividends/
+2025-08-07 08:20:18,AAPL: guys who sold looking dumb,"AAPL basically dodge the tariffs with Tim Cooks finesse. Cook has been dealing with China for decades. He knows how to negotiate.
+
+Apple just reported 10% revenue growth and 12% profit growth. 
+
+All those anti-trust lawsuits in the US will go away. Tim knows the game.
+
+But the main reason to keep investing in Apple:
+
+Apple has over a BILLION super loyal customers who continue to spend hundreds if not thousands of dollars on Apple products. They are stuck in the Apple ecosystem. The customer retention rate has to be 90-95%. Younger generations love Apple products. 
+
+No other company has this type of brand loyalty at such a massive scale that is willing to spend big dollars. ",0,29,stocks,AAPL,https://reddit.com/r/stocks/comments/1mjonq7/aapl_guys_who_sold_looking_dumb/
+2025-08-06 06:57:47,Investment opportunities with weakening dollars?,"What do you guys invest if dollar keeps weakening? 
+
+1. Stick with US companies. 
+Reasons: big companies especially tech companies have much revenue from foreign countries (e.g. Apple with more than 50%: https://myfinsight.com/aapl/income). The impact is mostly neutralized
+
+2. Foreign stocks. 
+Reasons: foreign assets convert back to US dollar become more valuable (e.g. CQQQ up 20% this year. https://finance.yahoo.com/quote/CQQQ/)
+
+3. Gold, Bitcoin etc. 
+Reasons: same as above.
+",0,31,investing,AAPL,https://reddit.com/r/investing/comments/1mirjgt/investment_opportunities_with_weakening_dollars/
+2025-08-05 14:35:31,Is AAPL still a buy?,"Compared to other companies such as Meta, Microsoft, or Google, it doesn’t seem like Apple’s stock growth has been that great lately. 
+
+Now, it is widely known that Apple can afford to be slower to the AI game since people will use their devices regardless. But, it still seems like they are doing it very very slowly and not giving it as much urgency as other Big Tech companies. 
+
+Nvidia and Microsoft recently overtook Apple as the world’s largest companies by market cap. 
+
+Where does this go next, and will Apple slowly become smaller than even more companies, and will they collapse in the next 50 years or so?",221,174,stocks,AAPL,https://reddit.com/r/stocks/comments/1mi465p/is_aapl_still_a_buy/
+2025-08-03 18:18:26,Top Politician Trades Breakdown: July 2025 - What Are They Signaling?,"Here’s a summary of the top 10 buys and sells by Congress this past month. Some interesting themes are emerging that might hint at what insiders expect in the months ahead.
+
+
+
+https://preview.redd.it/vfwou904wsgf1.png?width=1256&format=png&auto=webp&s=caa0e23a3bea2da2a13bb1a53c22445b2bf20ca9
+
+ **Top 10 Buys**
+
+AVGO (Broadcom) - Nancy Pelosi Pelosi’s million-dollar buy into AVGO isn’t subtle. With their recent AI-related chip expansion and VMware integration closing, this may be a bet on long-term enterprise cloud and AI infrastructure growth.
+
+US Treasury Bills - Earl Leroy Carter Classic flight to safety. With markets at all-time highs and trade noise heating up (tariff headlines), this could be a defensive hedge. Interestingly, he also sold Treasuries in the same timeframe. More on that below.
+
+OGVXX (Money Market) - John Rose Another safety play - cash-like instruments are getting love. Could be bracing for volatility, especially with elections nearing and major tech earnings coming up.
+
+BTCUSD (Bitcoin) - Brandon Gill Multiple buys into BTC suggest confidence and possibly anticipating more inflows or a response to a weakening dollar narrative.
+
+University Kansas Hospital Bonds - Suzan DelBene Healthcare muni bonds at this size ($250k–$500k) could be a longer-term interest rate or infrastructure play. Not exciting, but steady.
+
+Los Angeles CA Water Utility Bonds - Scott Peters Another muni. These are low-risk, long-term yielders - could be indicative of a rate peak thesis where bonds get reloaded.
+
+AAL (American Airlines) - Tim Moore Surprising pick given airline volatility. Could be a bet on travel demand heading into holiday season or reversion after summer pullback.
+
+L (Loews Corp), MKL, WTM - James French Hill All three are insurance/financial plays. Might signal expectations of rate stability or cash-generating businesses getting revalued upward.
+
+AAPL (Apple) - Tim Moore Classic long-term hold, but interesting timing with their earnings just around the corner. Potential bet on improved guidance or new AI hype/momentum?
+
+TD (Toronto-Dominion Bank) - Ro Khanna A cross-border financial? Possibly a rate sensitivity play or anticipation of North American banking consolidation.
+
+
+
+https://preview.redd.it/f6f1joy4wsgf1.png?width=1254&format=png&auto=webp&s=f3ced532acfcf8b3d2b49632c4d230c2eeb7d91a
+
+**Top 10 Sells**
+
+US Treasury Bills - Earl Leroy Carter Yep - same guy who bought them. This could be a rollover into new durations, but could also suggest shifting allocations as yields peak.
+
+OGVXX (Money Market) - John Rose Again, selling a cash-equivalent here. He may be rotating from safety into something else (or raising cash for new plays). Possibly speculative.
+
+TNA (Small-Cap Bull ETF) - Tim Moore Selling leveraged small-cap exposure after a recent rally might be locking in gains - or reducing risk ahead of election-driven volatility.
+
+SMCWX, AGTHX, CWGIX - John Rose Mutual fund trimming across growth and world funds. This could be part of broader de-risking or tax optimization.
+
+DAL (Delta Airlines) - Dave McCormick Sold just days after earnings. Might be disappointed with guidance or concerned about fuel prices and consumer strength.
+
+MSFT - John Rose A bold sell ahead of earnings. Could be locking in profit or anticipating weaker guidance in AI capex. 
+
+GOOGL - John Rose Same theme - multiple big tech sells pre-earnings. 
+
+BX (Blackstone) - James French Hill PE and REITs are sensitive to interest rates. This might suggest expectations of tighter credit or weaker returns ahead in private markets.
+
+SFNC - James French Hill Regional bank sell - still cautious sentiment in small bank exposure. Heavily affected by rate hikes and CRE risk.
+
+FLL - Susie Lee Smaller cap regional casino operator - likely shedding risk, or expecting slower discretionary spend in Q3.
+
+**Final Takes**
+
+There’s a clear theme of hedging risk and rotating defensively, especially among repeat names like John Rose and Tim Moore. Treasuries, money markets, munis, and even Bitcoin are showing up - each for different reasons, but the common thread may be caution. The big question is: What are they expecting on the macro front? Inflation resurgence? Rate volatility? A tech correction?
+
+
+
+The August 1 tariff changes are already in effect, now the real question is how global trade partners respond. Keep an eye on potential retaliation or ripple effects in the coming days. With Jackson Hole just weeks away, any signs of volatility could be early moves from smart money repositioning ahead of the Fed.",47,3,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1mgif0a/top_politician_trades_breakdown_july_2025_what/
+2025-08-03 17:45:29,"Week Recap: Weak job market, tariffs, and no rate cut. The S&P 500 closed lower 2.36%. It's biggest weekly drop since the week of May 18. July 28, 2025 – August 1, 2025","First of all, I don't want to be misunderstood. This heat map is weekly that it visualized via closing prices from July 25 to August 1.
+
+I had 18-week streak in Week Recap, but I took a break the last 2-week. Now, it's time for a fresh start 😀
+
+We know that August 1 is the tariff deadline, so we can wait to high volality. As expected, the stock market closed the week in negative. The S&P 500 made 4-day losing streak.
+
+📊 Here are the S&P 500's week-by-week results for the last 4 week,
+
+July 3 close at 6,279.35 - July 11 close at 6,259.75 🔴 (-0.31%)
+
+July 11 close at 6,259.75 - July 18 close at 6,296.79 🟢 (0.59%)
+
+July 18 close at 6,296.79 - July 25 close at 6,388.64 🟢 (1.46%)
+
+July 25 close at 6,388.64 - August 1 close at 6,238.01 🔴 (-2.36%)
+
+🔸 Monday: This week started with good news from EU that U.S. reached a trade deal. EU will purchase $750B worth of energy and invest $600B more than previously planned. The stock market opened mixed. The S&P 500 was lower, but Nasdaq was higher. During the session, Morgan Stanley's Wilson predicted 7,200 by Mid-2026. Also, Oppenheimer raised year end target to 7,100 from 5,950. The stock market closed slightly higher. 🟢
+
+🔸 Tuesday: The most important event was FOMC meeting in this week. Before the FOMC, the stock market opened flat. Job openings data released and fell by 275,000 to 7.437 million. Job market was weak in July. On the other hand, consumer confidence jumped 95.2 to 97.2 in July. It is still weak, but it is higher the lowest level in March. The U.S. and China have agreed to extend tariff truce, but it wasn't enough to lift. The stock market closed lower. 🔴
+
+🔸 Wednesday: Before the session, Q2 GDP was released and came at 3.0%. Q1 was -0.5%. It's a positive sign and the stock market opened higher. During the session, FOMC meeting completed and interest rates unchanged as expected. Powell said we have made no decisions about September meeting. However, CME FedWatch tool is showing 80% possibility of 25 point rate cut in September. The stock market closed lower again. 🔴
+
+🔸 Thursday: Before the session, Fed's favorite economic indicator that Core PCE inflation was released. Previous month data was revised to 2.8% year-over-year. July data is same as June and expectations. On the other hand, Microsoft and Meta released their earnings on Wednesday. The stocks smashed the expectations. The stock market opened higher. During the session, tariffs concerns dropped the indexes and the stock market closed lower. 🔴
+
+🔸 Friday: And, August 1 arrived. The unemployment rate rose in July. The stock market opened lower. Tariffs on Canada were increased from 25% to 35%. Many countries were impacted this increments because they did not reach any agreement yet. Trump announced the new tariffs will start August 7. The stock market closed lower. Also, he fires head of labor statistics. The S&P 500 dropped 1.60% and it's highest single day drop since May 21. 🔴
+
+We were in a good rally, but tariff concerns cut again. While a few countries have agreed, many are still in negotiations or something. Also, job market did not help to lift as Powell. I think, 6,400 might be highest level for a while. After the September, I'm still optimistic. 
+
+What do you think? What do you think? How was your week?
+
+❓ Note: Many people have asked where screenshots come from in my previous posts. I'm using Stock+ on iPhone and iPad. You can find it on the App Store. If you're using Android, I'm now sure if it's available, but you can try searching ""Stock Map"" or ""Heat Map"". ",191,19,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1mghrvv/week_recap_weak_job_market_tariffs_and_no_rate/
+2025-08-01 15:00:31,"r/Stocks Daily Discussion & Fundamentals Friday Aug 01, 2025","This is the daily discussion, so anything stocks related is fine, but the theme for today is on fundamentals, but if fundamentals aren't your thing then just ignore the theme.
+
+Some helpful day to day links, including news:
+
+* [Finviz](https://finviz.com/quote.ashx?t=spy) for charts, fundamentals, and aggregated news on individual stocks
+* [Bloomberg market news](https://www.bloomberg.com/markets)
+* StreetInsider news:
+  * [Market Check](https://www.streetinsider.com/Market+Check) - Possibly why the market is doing what it's doing including sudden spikes/dips
+  * [Reuters aggregated](https://www.streetinsider.com/Reuters) - Global news
+
+-----
+
+Most fundamentals are updated every 3 months due to the fact that corporations release earnings reports every quarter, so traders are always speculating at what those earnings will say, and investors may change the size of their holdings based on those reports.
+
+Expect a lot of volatility around earnings, but it usually doesn't matter if you're holding long term, but keep in mind the importance of earnings reports because a trend of declining earnings or a decline in some other fundamental will drive the stock down over the long term as well.
+
+But growth stocks don't rely so much on EPS or revenue as long as they beat some other metric like subscriber count:  Going from 1 million to 10 million subscribers means more revenue in the future.
+
+Value stocks do rely on earnings reports, investors look for wall street expectations to be beaten on both EPS & revenue.  You'll also find value stocks pay dividends, but never invest in a company solely for its dividend.
+
+
+See the following word cloud and click through for the wiki:
+
+[Market Cap - Shares Outstanding - Volume - Dividend - EPS - P/E Ratio - EPS Q/Q - PEG - Sales Q/Q - Return on Assets (ROA) - Return on Equity (ROE) - BETA - SMA - quarterly earnings](https://www.reddit.com/r/stocks/wiki/fundamentals-themed-post)
+
+If you have a basic question, for example ""what is EBITDA,"" then google ""investopedia EBITDA"" and click the Investopedia article on it; do this for everything until you have a more in depth question or just want to share what you learned.
+
+Useful links:
+
+* [Investopedia page](https://www.investopedia.com/fundamental-analysis-4689757/) on fundamental analysis including [Discounted Cash Flow](https://www.investopedia.com/university/dcf/) analysis; see [definition here](https://www.investopedia.com/terms/d/dcf.asp) and read [their PDF on the topic.](http://i.investopedia.com/inv/pdf/tutorials/fundamentalanalysis_intro.pdf)
+* [FINVIZ](https://finviz.com/quote.ashx?t=aapl) for fundamental data, charts, and aggregated news
+* [Earnings Whisper](https://www.earningswhispers.com/stocks/aapl) for earnings details
+
+See our past [daily discussions here.](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+%22r%2Fstocks+daily+discussion%22&restrict_sr=on&sort=new&t=all)  Also links for:  [Technicals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Atechnicals&restrict_sr=on&include_over_18=on&sort=new&t=all) Tuesday, [Options Trading](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Aoptions&restrict_sr=on&include_over_18=on&sort=new&t=all) Thursday, and [Fundamentals](https://www.reddit.com/r/stocks/search?q=author%3Aautomoderator+title%3Afundamentals&restrict_sr=on&include_over_18=on&sort=new&t=all) Friday.",16,712,stocks,AAPL,https://reddit.com/r/stocks/comments/1merxze/rstocks_daily_discussion_fundamentals_friday_aug/
+2025-08-01 02:06:37,Apple reports biggest revenue growth since December 2021,"Apple versus consensus estimates for the quarter ending June 28:
+
+* Earnings per share: $1.57 vs. $1.43 expected
+* Revenue: $94.04 billion vs. $89.53 billion expected
+
+* iPhone revenue: $44.58 billion vs. $40.22 billion expected
+* Mac revenue: $8.05 billion vs. $7.26 billion expected
+* iPad revenue: $6.58 billion vs. $7.24 billion expected
+* Other Products revenue: $7.40 billion vs. $7.82 billion expected
+* Services revenue. $27.42 billion vs. $26.80 billion expected
+* Gross margin: 46.5% vs. 45.9% expected
+
+Source: [https://www.cnbc.com/2025/07/31/apple-aapl-q3-earnings-report-2025.html](https://www.cnbc.com/2025/07/31/apple-aapl-q3-earnings-report-2025.html)",388,103,stocks,AAPL,https://reddit.com/r/stocks/comments/1mecqq7/apple_reports_biggest_revenue_growth_since/
+2025-07-19 08:20:50,17M How am I doing?,,134,100,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1m3ley2/17m_how_am_i_doing/
+2025-07-18 04:41:51,Any recommendations,"How bad is my portfolio guys?. I’ve been investing since 1 year so far and have only made about 500 dollars since then off my holdings. At a point it went up to 1500 in profit but after Tariff thing hit, it plunged down, what I can improve. Answers will be appreciated. Almost 13k CAD has been invested so far…
+",44,65,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1m2mehq/any_recommendations/
+2025-07-16 13:18:15,Do stocks in targeted 401k index funds have an unfair advantage?,"Since these stocks are purchased automatically by millions of employees every paycheck won't their stock prices almost always go up regardless of any short-term issues? 
+
+* For example, if a company like AAPL, which is frequently in targeted index funds, came out with a bad product, lots of people would sell their individual shares.  However, since it is part of most targeted index funds lots of people will still actually be buying it with their paychecks regardless of their latest bad announcement.
+
+
+It seems competitively unfair that a majority of peoples 401ks go to a select few mega companies that will continue to grow indefinitely in a self fulfilling cycle.  
+
+* People are buying AAPL because it is a top holding in most 401ks, which means its valuation will continue to grow, which means people will continue buying it, which means it will remain a top holding forever.",28,17,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1m16ldf/do_stocks_in_targeted_401k_index_funds_have_an/
+2025-07-13 23:41:18,"Week Recap: Trump announced new tariffs, but the stock market did not react highly. The S&P 500 closed down just 0.31%. July 7, 2025 – July 11, 2025","First of all, I don't want to be misunderstood. This heat map is weekly that it visualized via closing prices from July 3 to July 11.
+
+This week started with tariff concerns and ended with tariff concerns. Throughout the week, Trump announced lots of new tariffs on countries and commodities. 
+
+📊 Here are the S&P 500's week-by-week results for the last 4 week,
+
+June 13 close at 5,976.97 - June 20 close at 5,967.84 🔴 (-0.15%)
+
+June 20 close at 5,967.84 - June 27 close at 6,173.07 🟢 (3.44%)
+
+June 27 close at 6,173.07 - July 3 close at 6,279.35 🟢 (1.72%)
+
+July 3 close at 6,279.35 - July 11 close at 6,259.75 🔴 (-0.31%)
+
+🔸 Monday: The week started under the tariff concerns, so the stock market opened lower. Before the session, Scott Bessent said we're going to have several trade announcements in next 48 hours. China released gold reserves data and showing it has been buying gold for 8-months. During the session, Trump announced 25% tariff on South Korea and Japan starting August 1. Also, he announced 40% on Nyanmar, 30% on South Africa, 40% on Laos. As a result, the stock market closed down nearly 1%. 🔴
+
+🔸 Tuesday: The stock market opened flat. We've seen lots of times this opening in the week. Trump said August tariff deadline ""not 100% firm"", but he changed him thoughts and he said deadline won't extended. He also said we're going to send more weapons to Ukraine. Meanwhile, he said 50% tariff on copper and 200% tariff on pharmaceuticals. Elon Musk announced the launch of the 'America Party' and Tesla dropped more than 7%. The stock market closed lower again. 🔴
+
+🔸 Wednesday: The stock market higher as await trade talks. Trump announced 7 more tariff letters. Also, he continued to attack Powell for rate cuts. The Nasdaq closed record and Nvidia became the first company a $4T milestone. Impressive. The EU commision said it aims to reach a trade deal before August 1. EU progress still slow. The stock market closed higher. 🟢
+
+🔸 Thursday: The stock market opened flat again. Trump announced 50% tariff on Brazil. It could impact on coffee prices. Gold and Silver continued to rise, but Silver is the star of the week. Interestingly, jobless claims came in below expectations. Fed’s Daly expects two rate cut in 2025. These news lifted the stock market upper and closed positive. 🟢
+
+🔸 Friday: Trump announced a tariff 35% on Canada. The stock market opened lower. Silver surged to $38.50 and its highest level since 2011. Trump continued to attack Powell, but he said that asked if he'll fire Powell and said No. The stock market closed lower. 🔴
+
+The S&P 500 broke 2-week winning streak. Tariff concerns are headlines, but the stock market did not respond highly this before. If there's positive news from EU, Canada or China, it can help to lift the stock market. There was a heavy news flow, but the stock market was quiet. What do you think? How was your week?
+
+❓ Note: Many people have asked where screenshots come from in my previous posts. I'm using Stock+ on iPhone and iPad. You can find it on the App Store. If you're using Android, I'm now sure if it's available, but you can try searching ""Stock Map"" or ""Heat Map"". ",113,40,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1lyzl5n/week_recap_trump_announced_new_tariffs_but_the/
+2025-07-09 19:29:47,Nvidia becomes first company to touch $4 trillion market cap,"Nvidia ([NVDA](https://finance.yahoo.com/quote/NVDA)) stock gained more than an intraday record high on Wednesday, becoming the first company to ever hit a [market cap of $4 trillion](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-edge-higher-as-nvidia-hits-4-trillion-market-cap-135222358.html).
+
+The AI chip maker's valuation has now surpassed Apple's ([AAPL](https://finance.yahoo.com/quote/AAPL)) record market cap of $3.91 trillion reached in December 2024.
+
+At roughly 9:40 a.m ET, Nvidia shares hovered near a record of $164, building on its closing high of $160 in the prior session.",352,59,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1lvjimp/nvidia_becomes_first_company_to_touch_4_trillion/
+2025-07-08 01:49:57,Tesla stock slides after Elon Musk pitches new U.S. political party,"Tesla ([TSLA](https://finance.yahoo.com/quote/TSLA)) stock is sliding on Monday after CEO Elon Musk's latest foray into politics once again challenges President Trump. Separately, Wall Street is growing concerned over the loss of EV tax credits and regulatory credits stemming from Trump's ""One Big Beautiful Bill.""
+
+Over the weekend, Musk polled users on X about whether he should start an independent party called the America Party to challenge the government's status quo. Musk continued his complaints that Trump's bill would do nothing to rein in the deficit and offers little in terms of benefits to the American people.
+
+""By a factor of 2 to 1, you want a new political party and you shall have it!"" Musk said. ""Today, the America Party is formed to give you back your freedom.""
+
+Tesla stock [closed down roughly 6.8%](https://finance.yahoo.com/news/tesla-stock-drops-on-musks-battle-with-trump-over-new-political-america-party-loss-of-ev-tax-credits-140258537.html) in Monday trading.",100,23,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1lu4ui2/tesla_stock_slides_after_elon_musk_pitches_new_us/
+2025-07-06 00:34:11,"Week Recap: It was a short week, but S&P 500 closed at a fresh all-time high once again. Nonfarm Payrolls came in higher than expectations. June 30, 2025 – July 4, 2025","First of all, I don't want to be misunderstood. This heat map is weekly that it visualized via closing prices from June. 27 to July 3. 
+
+This week is a short week. It's only three and half working days due to July 4. Despite this, the stock market gained more than 1.5%.
+
+📊 Here are the S&P 500's week-by-week results for the last 4 week,
+
+June 6 close at 6,000.36 - June 13 close at 5,976.97 🔴 (-0.38%)
+
+June 13 close at 5,976.97 - June 20 close at 5,967.84 🔴 (-0.15%)
+
+June 20 close at 5,967.84 - June 27 close at 6,173.07 🟢 (3.44%)
+
+June 27 close at 6,173.07 - July 3 close at 6,279.35 🟢 (1.72%)
+
+🔸 Monday: After a quiet weekend, Monday started slightly higher. During the session, Trump continued to want from Powell urges lower interest rate. Also, EU is close to accept tariffs. As a result, the stock market closed higher around 0.5%. 🟢
+
+🔸 Tuesday: The feud between Trump and Musk continued and Tesla dropped more than 6% at the open. The stock market opened lower. Job Openings increased more than expectations and it gives a bit optimism, but it could not enough for positive side. Also, Senate passed Trump's tax cut bill and the companies could gain multi-trillion dollar costs. As a result, the stock market closed flat, but it's negative. 🔴
+
+🔸 Wednesday: The stock market opened flat again. Tech companies rebounded compared to yesterday and it's helping to lift the Nasdaq. Trump announced that Vietnam will pay U.S. 20% tariff on all goods sent from there into U.S. It's highly related to China because some of China goods is sending through Vietnam and other neighboring countries. The stock market closed higher. 🟢
+
+🔸 Thursday: June Nonfarm Payrolls released higher than expectations. Nonfarm Payrolls data could revision, but it's higher yet. It means that recession risk dropped. Also, the Fed will not cut rate in July. It seems that it could be negative, but the stock market preferred to focus on recession risk. Q1 GDP was negative. Strong Nonfarm Payrolls datas pointed Q2 GDP could be higher. Meanwhile, U.S. Dollar Index jumped back to 97. Thursday was a half-day and closed higher. 🟢
+
+🔸 Friday: Holiday.
+
+No recession, no rate cut and the stock market chose positive news. The S&P 500 completed 2-week winning streak. What do you think? How was your week?
+
+❓ Note: Many people have asked where screenshots come from in my previous posts. I'm using Stock+ on iPhone and iPad. You can find it on the App Store. If you're using Android, I'm now sure if it's available, but you can try searching ""Stock Map"" or ""Heat Map"". ",6,10,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1lsheh1/week_recap_it_was_a_short_week_but_sp_500_closed/
+2025-07-01 01:57:53,"Month Recap: June was mostly positive month. Israel-Iran War started and ended with a ceasefired. The S&P 500 gained nearly 5% and extended winning streak to 2-month. May. 31, 2025 - June. 30, 2025","First of all, I don’t want to be misunderstood. This heat map is monthly that it reflects closing prices from May. 30 to today.
+
+Today is the last day of June. June performed very well as May. The S&P 500 did not reach to May, but it's normal. The indexes recovered and reached new all-time high. The speed of increase has a bit slowed.
+
+The most important event was Israel-Iran War. It started and ended within month. We heard lots of news about tariffs, but many of them could not completed yet. It created daily volatility. Overall, June was a quiet month about negativity. Only 6-day closed in red. The most single-day drop was just 0.84%. On the other hand, The Dollar Index continues to make lower lows. It had returned to price Feb. 2022 level today.
+
+How was your month? Were you satisfied this month performance? Also, we had completed second quarter. What do you forecast company earnings? How do you feel about next 6 months of 2025?
+
+Lastly, June had 20 working days. 14-day of them closed in green. Here are the S&P 500's month-by-month results,
+
+Dec. 31 close at 5,881.63 - Jan. 31 close at 6,040.53 🟢 (+2.70%)
+
+Jan. 31 close at 6,040.53 - Feb. 28 close at 5,954.50 🔴 (-1.44%)
+
+Feb. 28 close at 5,954.50 - Mar. 31 close at 5,611.90 🔴 (-5.75%)
+
+Mar. 31 close at 5,611.90 - Apr. 30 close at 5,569.06 🔴 (-0.76%)
+
+Apr. 31 close at 5,569.06 - May. 30 close at 5,911.69 🟢 (+6.15%)
+
+May. 30 close at 5,911.90 - Jun. 30 close at 6,204.35 🟢 (+4.94%)
+
+❓ Note: Many people have asked where screenshots come from in my previous posts. I'm using Stock+ on iPhone and iPad. You can find it on the App Store. If you're using Android, I'm now sure if it's available, but you can try searching ""Stock Map"" or ""Heat Map"". ",17,2,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1loiaom/month_recap_june_was_mostly_positive_month/
+2025-06-30 23:21:10,How odd has GOOG been this past year or so?,"Alphabet has become the most profitable company in the world.
+
+It faces strong threats from regulatory capture and whether search is even relevant anymore.
+
+It faces strong competitors for the first time - with the likes of AAPL thinking of purchasing Perplexity a strong revenue stream may die for them.
+
+At the same time they are at the forefront of AI, Robotaxi and Quantum Compute with initial forays into Nuclear Fusion.
+
+This has got to be the oddest time for them and I think this quarter will be telling. Everyone is very nervous at an institutional level that they won't be able to escape all these headwinds. If we see a decline in search clicks, revenue, anything people are going to freak out. I'm not even sure there is an upside unless we see something like a 15% increase in search traffic. 
+
+However the news cycle is certainly overshadowing the fundamentals including free cashflow. 
+
+Those are the facts as I understand them. What do you all reckon?",52,59,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1loe8qu/how_odd_has_goog_been_this_past_year_or_so/
+2025-06-29 20:39:25,"Congressional Trading Report - June’s Largest Buys, Sells","# Congress’ Largest Buys - June Edition
+
+https://preview.redd.it/x5mbu44ssv9f1.png?width=1446&format=png&auto=webp&s=e1825dbcaf666105a71f97c22cb2c83f405aa3ae
+
+On the buy side this month, there are a few standouts. One of the largest single purchases comes from **Suzan DelBene**, who dropped **$500k-$1M into FPAYF**, a foreign payment solutions stock, definitely an interesting pick in the fintech space. She also made a sizable bond purchase tied to the University of Texas, likely a steady yield play.
+
+Then you’ve got **John Hickenlooper**, who made back-to-back buys in **Liberty Broadband (LBRDA and LBRDK)** \- both tracking in the **$250k-$500k** range. That’s a fairly concentrated bet on telecom/media, potentially tied to broader bullishness on Charter Communications or data infrastructure demand.
+
+On the alternative asset side, **Scott Peters** quietly slipped into a private equity investment via **Lynett Capital Partners III**, which tends to be a long-term, illiquid type of play.
+
+Republican **Michael McCaul** made smaller but notable buys in **Stanley Black & Decker (SWK)** and **Nucor (NUE)**, which both track with industrial and manufacturing exposure (maybe a macro bet on domestic production or infrastructure).
+
+But the most eyebrow-raising is probably **Brandon Gill**, who went heavy on **Bitcoin**, with **three separate BTC buys in June** all sized between **$100k-$250k**. This lines up perfectly with Bitcoin's bounce off recent lows, but whether it’s a long-term conviction or a speculative swing trade is anyone’s guess.
+
+  
+**Congress’ Largest Sells - June Edition**
+
+
+
+https://preview.redd.it/lzore0b3tv9f1.png?width=1356&format=png&auto=webp&s=6aec221276c8744813b6570974c703eb1aaa3e90
+
+On the flip side, the sell side is arguably more interesting this month. The biggest sells come from **Jefferson Shreve**, who unloaded **$500k-$1M of Apple (AAPL)** on June 23. He also trimmed **Amazon (AMZN)**, **Costco (COST)**, **Coca-Cola (KO)**, **Berkshire Hathaway (BRK/B)**, and even another Apple chunk later that same day. This reads like a broad de-risking of mega-cap names rather than something company-specific.
+
+Meanwhile, **Markwayne Mullin** made back-to-back **SPY sells**, both in the **$500k-$1M** range, on June 10 and 11. Could be hedging, could be fading the recent move toward all-time highs, or simply reducing overall exposure into summer volatility.
+
+On the fixed income side, **Suzan DelBene** offloaded **$250k-$500k in Ohio State municipal bonds**, which doesn’t scream anything shady, more likely just repositioning.
+
+The rest of the sells include **Tim Moore’s** sale of **American Airlines (AAL),** potentially a macro call on rising fuel costs and geopolitical risk, plus Shreve’s broader trimming across consumer staples and industrials.
+
+# And a Quick Note on Rob Bresnahan...
+
+One person who didn’t take a break in June? **Republican Rob Bresnahan**, who filed **54 separate trades this month alone (!!)**. Safe to say, nobody’s actively trading more than this guy on Capitol Hill right now.",45,7,StockMarket,AAPL,https://reddit.com/r/StockMarket/comments/1lngz3x/congressional_trading_report_junes_largest_buys/

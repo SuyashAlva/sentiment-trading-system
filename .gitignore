@@ -1,0 +1,21 @@
+# Environment
+   .env
+   venv/
+   __pycache__/
+
+   # Data
+   data/
+   backtest_results/
+   web_app/static/results/
+
+   # IDE
+   .idea/
+   .vscode/
+
+   # Mac
+   .DS_Store
+
+   # Python
+   *.pyc
+   *.pyo
+   *.egg-info/
