@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎯 Sentiment Trading System
 
 An AI-powered trading system that analyzes financial sentiment from news, Twitter/X, and Reddit to generate trading signals and backtest strategies.
@@ -251,3 +252,7 @@ Contributions welcome! Feel free to:
 ---
 
 **Star ⭐ this repo if it helped you learn!**
+=======
+# sentiment-trading-system
+AI-powered trading system using FinBERT for sentiment analysis
+>>>>>>> f3cc21aef00d5c58926f3e856abd0ef7dcc291b0
